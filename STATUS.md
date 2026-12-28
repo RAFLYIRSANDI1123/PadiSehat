@@ -1,24 +1,13 @@
-# STATUS PadiSehat (root — catatan OpenCode, maks 20 baris)
+# STATUS PadiSehat
 
-## Selesai
-- **Logo PadiSehat**: Dipasang di header & footer semua 5 halaman (index, periksa, periksa-manual, panduan, catatan). Favicon 32x32 + apple-touch-icon 180x180 dibuat dari logo asli (1024x1024 JPEG). Logo dioptimasi ke `logo-header.jpeg` (3 KB, 200x200).
-- **Struktur folder**: `api/`, `assets/`, `css/`, `data/`, `docs/`, `js/`, `lib/` rapi. HTML root: index, periksa, periksa-manual, panduan, catatan.
-- **Supabase online**: conditions=13, symptoms=17, rice_phases=7 (REST API 200 OK).
-- **Gemini AI**: foto padi → 200 mode "ai", idData blas-daun (tinggi). `api/diagnosis.js` + retry.
-- **Kamera**: Buka Kamera → getUserMedia live preview; Pilih dari Galeri → file explorer.
-- **Encoding**: mojibake diperbaiki ("0 sampai 20 hari", sumber data pakai "—").
-- **Badge**: "Kelebihan hara" benar.
-- **.gitignore**: melindungi `.env.local`, `node_modules/`; `.env.example` boleh commit.
-- **sw.js** cache v5 (logo + favicon baru).
-- **Verifikasi screenshot**: logo tampil di 10 halaman (5 desktop + 5 mobile), tidak ada 404/console error.
+## LIVE (teruji)
+- GitHub: https://github.com/RAFLYIRSANDI1123/PadiSehat (branch main, commit 4029544).
+- Vercel: https://padisehat.vercel.app (project rafli-irsandi/padisehat, Hobby, terhubung ke GitHub; push main = deploy otomatis).
+- Env Vercel terpasang (production/preview/development): SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY, PADISEHAT_AI_API_KEY. Nilai tidak pernah ditampilkan/di-commit; .env.local + node_modules diabaikan git.
+- Supabase: conditions 13, symptoms 17, rice_phases 7 baca publik; diagnosis_requests/diagnosis_results/field_notes tertutup (401); bucket diagnosis-photos privat. Production terbukti memakai Supabase, bukan fallback JSON.
+- Audit fitur production (Playwright, docs/tools/test-audit-fitur.mjs): 5 halaman, API diagnosis mode=ai (bukan contoh), alur galeri→hasil AI→simpan catatan, wizard 7 langkah, panduan filter/cari/detail, jadwal+BWD+ekspor, service worker, mobile 390px tanpa overflow, 0 error konsol/jaringan. Screenshot: docs/screenshot/audit/.
+- Perbaikan terakhir: pemetaan skema Supabase→skema aplikasi di js/data-source.js (kolom name/category/phases/characteristic_symptoms/example_photo dll.), cache SW padisehat-v13.
 
-## Error yang masih ada
-- Frontend belum baca tabel rice_phases dari Supabase (baru conditions + symptoms via data-source.js).
-- Uji HP nyata (kamera HP, WhatsApp, offline) belum.
-- Env Vercel production belum diisi; belum deploy (butuh izin).
-- Repo Git khusus PadiSehat belum dibuat (root repo = home dir).
-
-## Langkah berikutnya
-1. Tambah baca rice_phases (7 fase) ke `js/data-source.js`.
-2. Uji izin kamera ditolak + galeri + periksa manual sampai hasil.
-3. Minta izin owner untuk deploy Vercel.
+## Sisa pekerjaan (minor)
+- Uji kamera nyata (getUserMedia) belum dilakukan di perangkat berkamera; kode sudah punya fallback izin ditolak.
+- Deploy ulang manual tidak diperlukan lagi; GitHub↔Vercel aktif.

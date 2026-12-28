@@ -1,20 +1,13 @@
-﻿# STATUS PadiSehat
+# STATUS PadiSehat
 
-## Tahap_ENV (selesai)
-- `.env.local` diperbarui: 4 variabel inti lengkap (SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY, PADISEHAT_AI_API_KEY) + 2 opsional (PROVIDER, MODEL). Nilai tidak ditampilkan.
-- `.env.example`: 4 variabel dengan penanda tempat (publishable_key_supabase, secret_key_supabase_baru, kunci_gemini_baru).
-- `.gitignore`: `.env.local` dan `.env*.local` diabaikan; `!.env.example` boleh dilacak. `git check-ignore` membuktikan `.env.local` terabaikan (`!!`).
-- Backend: `api/diagnosis.js` baca PADISEHAT_AI_API_KEY; `lib/supabase-server.js` baca SUPABASE_URL + SERVICE_ROLE_KEY; `api/public-config.js` hanya kirim URL + ANON_KEY ke frontend.
-- Frontend (`js/`): tidak ada referensi SERVICE_ROLE/AI key. Data via `/api/public-config` (tabel conditions, symptoms). Catatan: rice_phases belum dibaca frontend.
-- Penanda tempat → pesan jelas: public-config.enabled=false + catatan; diagnosis mode "contoh" berlabel. Diverifikasi test-placeholder.mjs.
+## LIVE (teruji)
+- GitHub: https://github.com/RAFLYIRSANDI1123/PadiSehat (branch main, commit 4029544).
+- Vercel: https://padisehat.vercel.app (project rafli-irsandi/padisehat, Hobby, terhubung ke GitHub; push main = deploy otomatis).
+- Env Vercel terpasang (production/preview/development): SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY, PADISEHAT_AI_API_KEY. Nilai tidak pernah ditampilkan/di-commit; .env.local + node_modules diabaikan git.
+- Supabase: conditions 13, symptoms 17, rice_phases 7 baca publik; diagnosis_requests/diagnosis_results/field_notes tertutup (401); bucket diagnosis-photos privat. Production terbukti memakai Supabase, bukan fallback JSON.
+- Audit fitur production (Playwright, docs/tools/test-audit-fitur.mjs): 5 halaman, API diagnosis mode=ai (bukan contoh), alur galeri→hasil AI→simpan catatan, wizard 7 langkah, panduan filter/cari/detail, jadwal+BWD+ekspor, service worker, mobile 390px tanpa overflow, 0 error konsol/jaringan. Screenshot: docs/screenshot/audit/.
+- Perbaikan terakhir: pemetaan skema Supabase→skema aplikasi di js/data-source.js (kolom name/category/phases/characteristic_symptoms/example_photo dll.), cache SW padisehat-v13.
 
-## Bukti Lokal
-- Server localhost:8123 jalan; /api/public-config → enabled:true (kunci asli terbaca).
-- test-api-real.mjs: foto padi → 200 mode "ai", idData blas-daun (keyakinan tinggi).
-- test-states.mjs: tanpa kunci → mode "contoh"; test-placeholder.mjs: nilai penanda → pesan jelas.
-- Syntax check semua file backend OK.
-
-## Sisa Pekerjaan
-- Uji HP nyata (kamera, WhatsApp, offline) belum.
-- Env Vercel production belum diisi (butuh izin deploy).
-- Repo Git khusus PadiSehat belum dibuat (root repo = home dir); `.env.local` aman, tidak masuk GitHub.
+## Sisa pekerjaan (minor)
+- Uji kamera nyata (getUserMedia) belum dilakukan di perangkat berkamera; kode sudah punya fallback izin ditolak.
+- Deploy ulang manual tidak diperlukan lagi; GitHub↔Vercel aktif.
