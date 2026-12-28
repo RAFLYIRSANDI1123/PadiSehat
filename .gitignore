@@ -15,3 +15,5 @@ node_modules/
 
 # Temporary screenshots/output
 tmp-*.png
+.vercel
+.env*
