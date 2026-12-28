@@ -1,0 +1,147 @@
+[
+  {
+    "id": "bercak-belah-ketupat",
+    "label": "Bercak belah ketupat/gelendong tengah abu-abu",
+    "kandidat_kondisi": [
+      "blas-daun"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "leher-malai-hitam",
+    "label": "Leher malai hitam dan malai hampa",
+    "kandidat_kondisi": [
+      "blas-leher"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "tepi-daun-kuning-kering",
+    "label": "Tepi/ujung daun kuning bergelombang lalu kering",
+    "kandidat_kondisi": [
+      "hawar-daun-bakteri",
+      "kekurangan-nitrogen"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "bibit-layu-menggulung",
+    "label": "Bibit layu, daun menggulung dan mengering",
+    "kandidat_kondisi": [
+      "hawar-daun-bakteri",
+      "penggerek-batang"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "kerdil-daun-oranye",
+    "label": "Tanaman kerdil, daun kuning-oranye, anakan sedikit",
+    "kandidat_kondisi": [
+      "tungro",
+      "kekurangan-nitrogen"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "bercak-oval-pelepah-bawah",
+    "label": "Bercak oval abu-abu pada pelepah dekat air",
+    "kandidat_kondisi": [
+      "hawar-pelepah",
+      "busuk-batang"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "bercak-bulat-cokelat",
+    "label": "Bercak bulat/oval cokelat pada daun dan gabah",
+    "kandidat_kondisi": [
+      "bercak-cokelat",
+      "blas-daun"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "batang-busuk-sklerotia",
+    "label": "Batang busuk dekat air dengan bintik hitam keras",
+    "kandidat_kondisi": [
+      "busuk-batang"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "wereng-pangkal-rumpun",
+    "label": "Serangga kecil cokelat berkumpul di pangkal rumpun",
+    "kandidat_kondisi": [
+      "wereng-cokelat"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "tanaman-kering-hopperburn",
+    "label": "Tanaman kuning-cokelat kering mengelompok",
+    "kandidat_kondisi": [
+      "wereng-cokelat"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "sundep",
+    "label": "Pucuk/anakan layu mati (sundep)",
+    "kandidat_kondisi": [
+      "penggerek-batang",
+      "hawar-daun-bakteri"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "beluk",
+    "label": "Malai putih hampa (beluk)",
+    "kandidat_kondisi": [
+      "penggerek-batang",
+      "blas-leher"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "bibit-terpotong-rumpun-hilang",
+    "label": "Bibit terpotong di pangkal, rumpun hilang",
+    "kandidat_kondisi": [
+      "keong-mas",
+      "tikus-sawah"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "telur-merah-muda",
+    "label": "Telur merah muda cerah pada batang/pematang",
+    "kandidat_kondisi": [
+      "keong-mas"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "batang-terpotong-liang",
+    "label": "Batang terpotong, ada liang/jejak di pematang",
+    "kandidat_kondisi": [
+      "tikus-sawah"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "daun-tua-kuning",
+    "label": "Daun tua hijau kekuningan, tanaman kerdil",
+    "kandidat_kondisi": [
+      "kekurangan-nitrogen",
+      "tungro"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  },
+  {
+    "id": "terlalu-hijau-rimbun",
+    "label": "Tanaman terlalu hijau, rimbun, batang lemah/rebah",
+    "kandidat_kondisi": [
+      "kelebihan-nitrogen"
+    ],
+    "pertanyaan_lanjutan": "Periksa fase tanaman, pola penyebaran, kondisi air, riwayat pupuk, dan tanda pembeda pada record kandidat sebelum menyimpulkan."
+  }
+]

@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hasil Pemeriksaan — PadiSehat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2F0E6',
+        'on-primary-container': '#123820',
+        'secondary': '#7F5700',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFF1CE',
+        'on-secondary-container': '#432C00',
+        'tertiary': '#623A1B',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F7EAE0',
+        'on-tertiary-container': '#482407',
+        'accent-lime': '#A6D854',
+        'on-accent-lime': '#122318',
+        'accent-gold': '#F2C138',
+        'on-accent-gold': '#1F1600',
+        'water-blue': '#026AA2',
+        'on-water-blue': '#FFFFFF',
+        'water-container': '#E0F2FE',
+        'on-water-container': '#074267',
+        'success': '#1B5E34',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A5B04',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'surface': '#F6F8F4',
+        'on-surface': '#121E16',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF3EC',
+        'surface-container': '#E5ECE2',
+        'surface-container-high': '#DAE4D6',
+        'on-surface-variant': '#3C4A41',
+        'outline': '#5D6B61',
+        'outline-variant': '#CFD9CD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 300; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header Navigasi Utama -->
+  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+    <div class="max-w-[1240px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-10 h-10 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">eco</span>
+        </span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">PadiSehat</span>
+      </a>
+
+      <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Beranda</span>
+        </a>
+        <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">
+          <span data-design-text-token="label-lg">Periksa Padi</span>
+        </a>
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Panduan</span>
+        </a>
+        <a href="../beranda-desktop/BerandaDesktop.html#jadwal-sawah" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Catatan Sawah</span>
+        </a>
+      </nav>
+
+      <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:opacity-90 transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Periksa Padi Saya</span>
+        <span class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime inline-flex items-center justify-center" aria-hidden="true">
+          <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1240px] w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+    <!-- Bar Kembali -->
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../pertanyaan-gejala-desktop/PertanyaanGejalaDesktop.html" class="inline-flex items-center gap-gutter-sm min-h-[48px] px-gutter-md rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface hover:border-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Ubah Jawaban Gejala</span>
+      </a>
+      <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">
+        Hasil pemeriksaan bukan diagnosis pasti • Selalu cek ulang kondisi di sawah
+      </span>
+    </div>
+
+    <!-- Baris Utama: Foto Petani + Kemungkinan Terbesar -->
+    <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- Foto Petani & Ringkasan Input -->
+      <aside class="col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden flex flex-col">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMSaU46wu1IRGJVebd7UpudFO0PvlfJCpageWPcnSE4f0WhlIAwAuq11_ETHHtR_TnXhKzbziEerAbRCFS61dhQ4AU6sn9UDcNmY71VUJGyvY9T6nFFI5JX5eHPfq_8bzsXD1pXxCO1wmnuMuLqZefOB1wSc0Y5RdsjDsCMHbuO5izrmccq5A9Y8fFjgkD9QB9mzfSMf8u9AjXh8fNg1XRSIeIHUwFG61ZUHYuzgtu9GzmNRzMFUK1O437A-g" alt="Foto daun padi yang diperiksa oleh petani" class="w-full h-60 object-cover">
+        <div class="p-gutter-lg flex-1 flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Foto &amp; Jawaban Anda</h2>
+          <dl class="flex flex-col gap-gutter-sm text-body-md">
+            <div class="flex justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-xs">
+              <dt class="text-on-surface-variant">Fase padi</dt>
+              <dd class="font-label text-label-md text-on-surface">Anakan Aktif</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-xs">
+              <dt class="text-on-surface-variant">Bagian</dt>
+              <dd class="font-label text-label-md text-on-surface">Daun padi</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-xs">
+              <dt class="text-on-surface-variant">Kondisi air</dt>
+              <dd class="font-label text-label-md text-on-surface">Macak-macak</dd>
+            </div>
+            <div class="flex justify-between gap-gutter-sm">
+              <dt class="text-on-surface-variant">Pupuk terakhir</dt>
+              <dd class="font-label text-label-md text-on-surface">&lt; 10 hari lalu</dd>
+            </div>
+          </dl>
+        </div>
+      </aside>
+
+      <!-- Kemungkinan Terbesar & Tingkat Keyakinan -->
+      <section class="col-span-8 bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-wrap items-start justify-between gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-primary">KEMUNGKINAN TERBESAR</span>
+            <h1 data-design-text-token="display-lg" class="font-headline text-headline-lg text-on-surface mt-1">
+              Blas Daun
+            </h1>
+            <p data-design-text-token="body-lg" class="text-body-lg text-on-surface-variant mt-1">
+              Penyakit jamur pada daun yang sering muncul saat tanaman muda dan baru dipupuk nitrogen.
+            </p>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-sm rounded-lg bg-success-container text-on-success-container flex items-center gap-gutter-sm shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified</span>
+            <div>
+              <p class="font-label text-label-sm">Tingkat Keyakinan</p>
+              <p data-design-text-token="title-lg" class="font-headline text-title-lg">Tinggi</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cocok & Tidak Cocok -->
+        <div class="grid grid-cols-2 gap-gutter-lg">
+          <div class="bg-primary-container/55 rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-primary">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">check_circle</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Gejala yang Cocok</h2>
+            </div>
+            <ul class="flex flex-col gap-gutter-xs text-body-md text-on-surface">
+              <li>• Bercak cokelat berbentuk belah ketupat dengan tengah kelabu pada daun.</li>
+              <li>• Muncul di fase anakan aktif yang baru dipupuk urea (&lt; 10 hari).</li>
+              <li>• Air sawah macak-macak dan lembap di pagi hari.</li>
+            </ul>
+          </div>
+
+          <div class="bg-surface-container-low rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">info</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Yang Tidak Cocok / Perlu Dicek</h2>
+            </div>
+            <ul class="flex flex-col gap-gutter-xs text-body-md text-on-surface-variant">
+              <li>• Tidak ada wereng terlihat di pangkal batang.</li>
+              <li>• Pastikan ujung daun tidak mengering memanjang seperti kresek.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Kemungkinan Lain -->
+        <div class="border-t border-outline-variant pt-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Kemungkinan lain:</span>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">
+              Bercak Cokelat (Sedang)
+            </a>
+            <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface font-label text-label-md">
+              Hawar Daun Bakteri / Kresek (Rendah)
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Baris Tuntunan Perawatan & Pencegahan & Tanda Bahaya -->
+    <div class="grid grid-cols-12 gap-gutter-lg items-stretch">
+      <!-- Langkah Perawatan Hari Ini -->
+      <section class="col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm text-primary">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">task_alt</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Langkah Perawatan Hari Ini</h2>
+        </div>
+        <ol class="flex flex-col gap-gutter-md text-body-md text-on-surface">
+          <li class="bg-surface-container-low rounded-lg p-gutter-md">
+            <strong>1. Tunda pupuk nitrogen (Urea):</strong> Jangan tambah urea dulu saat bercak aktif menyebar.
+          </li>
+          <li class="bg-surface-container-low rounded-lg p-gutter-md">
+            <strong>2. Atur genangan air:</strong> Jaga air tetap macak-macak, tidak terlalu kering dan tidak tergenang dalam.
+          </li>
+          <li class="bg-surface-container-low rounded-lg p-gutter-md">
+            <strong>3. Bersihkan pematang:</strong> Cabut gulma di sekitar petak agar embun cepat kering oleh angin.
+          </li>
+        </ol>
+      </section>
+
+      <!-- Pencegahan -->
+      <section class="col-span-4 bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm text-secondary">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">shield</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pencegahan</h2>
+        </div>
+        <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface">
+          <li>• Gunakan varietas padi yang tahan blas di musim hujan.</li>
+          <li>• Berikan pupuk berimbang sesuai Bagan Warna Daun (BWD).</li>
+          <li>• Atur jarak tanam sistem legowo agar udara mengalir lancar.</li>
+          <li>• Jangan menanam benih dari petak yang sebelumnya terserang blas.</li>
+        </ul>
+      </section>
+
+      <!-- Tanda Bahaya Hubungi Penyuluh -->
+      <section class="col-span-3 bg-error-container border border-error/30 rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm text-on-error-container">
+            <span class="material-symbols-outlined text-[26px]" aria-hidden="true">warning</span>
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg">Tanda Bahaya</h2>
+          </div>
+          <p data-design-text-token="body-md" class="text-body-md text-on-error-container">
+            Segera hubungi <strong>Penyuluh Pertanian (PPL)</strong> jika bercak mulai naik ke leher malai, daun mengering luas, atau hampir seperempat petak terserang.
+          </p>
+        </div>
+
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-md rounded-full bg-error text-on-error hover:opacity-90">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">support_agent</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Info Penyuluh</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Sumber Data Resmi -->
+    <section class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">menu_book</span>
+        <p data-design-text-token="body-md" class="text-body-md text-on-surface">
+          <strong>Sumber data:</strong> Kementerian Pertanian Republik Indonesia (Balai Besar Penelitian Tanaman Padi) &amp; International Rice Research Institute (IRRI).
+        </p>
+      </div>
+      <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" class="font-label text-label-lg text-primary underline">
+        Periksa Petak Lain
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer Konsisten -->
+  <footer class="bg-primary text-on-primary mt-auto">
+    <div class="max-w-[1240px] mx-auto px-gutter-lg py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[24px] text-accent-lime" aria-hidden="true">eco</span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg">PadiSehat</span>
+        </div>
+        <p data-design-text-token="body-md" class="text-body-md text-on-primary/85">
+          Sumber acuan: Kementerian Pertanian Republik Indonesia &amp; International Rice Research Institute (IRRI).
+        </p>
+      </div>
+      <p data-design-text-token="label-md" class="font-label text-label-md text-on-primary/90">
+        Untuk tanda bahaya berat, segera hubungi Penyuluh Pertanian Lapangan (PPL) setempat.
+      </p>
+    </div>
+  </footer>
+
+
+
+</body></html>

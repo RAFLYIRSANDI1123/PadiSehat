@@ -1,0 +1,320 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <!-- Ikon garis memakai keluarga Lucide Icons (ISC License, lucide.dev) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PadiSehat membantu petani memeriksa kondisi padi dari foto, menjawab gejala singkat, dan mendapatkan tuntunan perawatan dari data resmi.">
+  <title>PadiSehat — Periksa Padi, Rawat dengan Tepat</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Text:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Langsung ke isi</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="PadiSehat beranda">
+        <img src="assets/images/logo-header.png" alt="Logo PadiSehat" class="brand-logo" width="240" height="73">
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="index.html" aria-current="page">Beranda</a>
+        <a href="periksa.html">Periksa Padi</a>
+        <a href="panduan.html">Panduan</a>
+        <a href="catatan.html">Catatan Sawah</a>
+      </nav>
+
+      <a href="periksa.html" class="header-cta">
+        <span>Periksa Padi Saya</span>
+        <span class="cta-arrow" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- Hero -->
+    <section class="hero" aria-label="Periksa kondisi padi">
+      <div class="container">
+        <div class="hero-card">
+          <img src="assets/images/hero-petani-sawah.jpg" alt="Petani memeriksa daun padi di sawah pada pagi hari" class="hero-media" width="1200" height="800" fetchpriority="high">
+          <div class="hero-overlay" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="hero-badge">
+              <svg class="icon" style="width:18px;height:18px" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Tuntunan dari data resmi Kementan dan IRRI</span>
+            </div>
+
+            <h1 class="display">Padi sakit? Periksa dulu, rawat dengan tepat.</h1>
+            <p class="body-lg hero-lead">Foto daun atau bagian padi yang bermasalah, jawab beberapa pertanyaan singkat, lalu lihat langkah perawatan yang aman untuk hari ini.</p>
+
+            <div class="hero-actions">
+              <a href="periksa.html" class="btn btn-primary">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg>
+                <span>Foto Padi</span>
+                <span class="btn-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+              </a>
+
+              <a href="periksa.html?sumber=galeri" class="btn btn-secondary">
+                <svg class="icon icon-lg" style="color:var(--primary)" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.86-3.86a2 2 0 0 0-2.83 0L6 21"/></svg>
+                <span>Pilih dari Galeri</span>
+              </a>
+
+              <a href="periksa-manual.html" class="btn btn-outline" style="background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.55)">
+                <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                <span>Periksa Manual Tanpa Foto</span>
+              </a>
+            </div>
+
+            <p class="hero-note">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="width:20px;height:20px"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              <span>Hasil berupa kemungkinan, bukan vonis pasti. Untuk kondisi berat, hubungi Penyuluh Pertanian Lapangan (PPL) setempat.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars" aria-label="Keunggulan utama">
+          <div class="pillar">
+            <span class="pillar-icon green" aria-hidden="true">
+              <!-- Lucide: camera -->
+              <svg viewBox="0 0 24 24"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></svg>
+            </span>
+            <div>
+              <p class="title-md">Foto dari sawah</p>
+              <p class="body-md muted">Pakai kamera atau galeri HP</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon gold" aria-hidden="true">
+              <!-- Lucide: sprout -->
+              <svg viewBox="0 0 24 24"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"/><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"/><path d="M5 21h14"/></svg>
+            </span>
+            <div>
+              <p class="title-md">13 kondisi padi</p>
+              <p class="body-md muted">Penyakit, hama, dan kekurangan hara</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon green" aria-hidden="true">
+              <!-- Lucide: list-checks -->
+              <svg viewBox="0 0 24 24"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></svg>
+            </span>
+            <div>
+              <p class="title-md">Langkah hari ini</p>
+              <p class="body-md muted">Bahasa sederhana dan jelas</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon lime" aria-hidden="true">
+              <!-- Lucide: triangle-alert -->
+              <svg viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            </span>
+            <div>
+              <p class="title-md">Tanda bahaya jelas</p>
+              <p class="body-md muted">Tahu kapan perlu hubungi penyuluh</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cara kerja singkat -->
+    <section class="section" aria-labelledby="cara-kerja">
+      <div class="container">
+        <span class="eyebrow">Cara kerja</span>
+        <h2 class="h2" id="cara-kerja" style="margin-top:8px;margin-bottom:24px">Tiga langkah sederhana</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num" aria-hidden="true">1</div>
+            <div>
+              <p class="title-md">Foto bagian yang sakit</p>
+              <p class="body-md muted">Ambil foto daun, batang, atau bulir yang bermasalah. Bisa pakai kamera atau pilih dari galeri.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num" aria-hidden="true">2</div>
+            <div>
+              <p class="title-md">Jawab gejala singkat</p>
+              <p class="body-md muted">Jawab beberapa pertanyaan mudah tentang warna, bentuk bercak, dan kondisi sawah.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num" aria-hidden="true">3</div>
+            <div>
+              <p class="title-md">Lihat tuntunan perawatan</p>
+              <p class="body-md muted">Dapatkan kemungkinan masalah, alasan yang cocok, dan langkah aman yang bisa dilakukan hari ini.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pemeriksaan bertahap / konteks -->
+    <section class="section" style="padding-top:0" aria-labelledby="pemeriksaan-tepat">
+      <div class="container two-col">
+        <div class="col-5">
+          <span class="eyebrow">Pemeriksaan bertahap</span>
+          <h2 class="h2" id="pemeriksaan-tepat">Cocokkan foto daun dan kondisi sawah sebelum masalah meluas</h2>
+          <p class="body-md muted">Setiap masalah padi muncul di umur tanaman yang berbeda. PadiSehat menanyakan fase tanam, kondisi air, dan pupuk terakhir agar kemungkinan penyebabnya lebih tepat sasaran.</p>
+
+          <div class="tag-row" aria-label="Contoh fase tanaman">
+            <span class="tag">Persemaian</span>
+            <span class="tag">Vegetatif awal</span>
+            <span class="tag tag-active">Anakan aktif</span>
+            <span class="tag">Bunting</span>
+            <span class="tag">Berbunga</span>
+            <span class="tag">Pengisian bulir</span>
+          </div>
+
+          <div>
+            <a href="periksa-manual.html" class="btn btn-outline">
+              <span>Periksa Manual Tanpa Foto</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-7">
+          <div class="card-editorial">
+            <img src="assets/images/irigasi-sawah.jpg" alt="Hamparan sawah hijau dengan saluran air yang teratur" class="editorial-img" width="880" height="660" loading="lazy">
+            <div class="editorial-footer">
+              <div>
+                <p class="title-lg">Pemeriksaan bukan diagnosis pasti</p>
+                <p class="body-md" style="opacity:.92;margin-top:4px">Hasil menunjukkan kemungkinan terbesar beserta alasan gejala yang cocok dan yang belum bisa dipastikan dari foto.</p>
+              </div>
+              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gejala sering terlihat -->
+    <section class="section" style="background:var(--surface-low)" aria-labelledby="gejala-sering">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Panduan cepat</span>
+            <h2 class="h2" id="gejala-sering">Gejala yang sering terlihat di sawah</h2>
+          </div>
+          <a href="panduan.html" class="btn btn-secondary">
+            <span>Lihat semua 13 kondisi</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="grid-4">
+          <a href="panduan.html#blas-daun" class="card-geo">
+            <div class="card-geo-img">
+              <img src="assets/images/blas-daun.jpg" alt="Daun padi dengan bercak blas berbentuk belah ketupat" loading="lazy" width="760" height="760">
+              <span class="card-geo-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+              </span>
+            </div>
+            <div class="card-geo-body">
+              <h3 class="title-lg">Blas daun</h3>
+              <p class="body-md muted">Bercak cokelat berbentuk belah ketupat dengan bagian tengah keabu-abuan.</p>
+              <span class="card-geo-btn" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </a>
+
+          <a href="panduan.html#hawar-daun-bakteri" class="card-geo">
+            <div class="card-geo-img">
+              <img src="assets/images/hawar-daun-bakteri.jpg" alt="Daun padi menguning dan mengering dari tepi daun" loading="lazy" width="1200" height="675">
+              <span class="card-geo-icon" style="color:var(--water-blue)" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+              </span>
+            </div>
+            <div class="card-geo-body">
+              <h3 class="title-lg">Hawar daun (kresek)</h3>
+              <p class="body-md muted">Tepi daun menguning lalu mengering memanjang seperti terbakar.</p>
+              <span class="card-geo-btn" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </a>
+
+          <a href="panduan.html#wereng-cokelat" class="card-geo">
+            <div class="card-geo-img">
+              <img src="assets/images/wereng-cokelat.jpg" alt="Wereng cokelat di pangkal batang padi" loading="lazy" width="1200" height="675">
+              <span class="card-geo-icon" style="color:var(--tertiary)" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 2 1.88 1.88"/><path d="M14.12 3.88 16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M6 17H3"/><path d="M17.47 9c1.93-.2 3.53-1.9 3.53-4"/><path d="M18 13h4"/><path d="M18 17h3"/></svg>
+              </span>
+            </div>
+            <div class="card-geo-body">
+              <h3 class="title-lg">Wereng cokelat</h3>
+              <p class="body-md muted">Serangga kecil di pangkal batang yang membuat rumpun padi menguning dan mengering.</p>
+              <span class="card-geo-btn" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </a>
+
+          <a href="panduan.html#kekurangan-nitrogen" class="card-geo">
+            <div class="card-geo-img">
+              <img src="assets/images/kekurangan-nitrogen.jpg" alt="Daun padi menguning merata karena kekurangan hara" loading="lazy" width="580" height="320">
+              <span class="card-geo-icon" style="color:var(--secondary)" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5 8-6.36 8-10.02A6 6 0 0 0 6.02 6C3 6 2 8 2 10c0 3.5 3 6 6 6h.5"/><path d="M13 10c-2 2-3 4.5-3 8"/></svg>
+              </span>
+            </div>
+            <div class="card-geo-body">
+              <h3 class="title-lg">Kekurangan nitrogen</h3>
+              <p class="body-md muted">Daun tampak pucat atau menguning merata dan pertumbuhan anakan melambat.</p>
+              <span class="card-geo-btn" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Peringatan -->
+    <section class="section" aria-labelledby="peringatan-diagnosis">
+      <div class="container">
+        <div class="warning-banner">
+          <div class="warning-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          </div>
+          <div>
+            <h2 class="title-lg" id="peringatan-diagnosis">Penting: hasil pemeriksaan adalah kemungkinan</h2>
+            <p class="body-md muted" style="margin-top:6px">PadiSehat membantu mengenali gejala awal dari foto dan jawaban Anda. Hasilnya bisa berbeda jika foto kurang jelas atau gejalanya mirip masalah lain. Untuk kerusakan berat, wabah cepat meluas, atau sebelum memakai pestisida, pastikan dulu dengan Penyuluh Pertanian Lapangan (PPL) setempat dan baca label produk.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-footer-final.png" alt="Logo PadiSehat" class="footer-brand-logo" width="320" height="97">
+      </div>
+      <p class="footer-source">Sumber acuan: Kementerian Pertanian Republik Indonesia dan International Rice Research Institute (IRRI).</p>
+      <p class="footer-note">Untuk tanda bahaya berat, segera hubungi Penyuluh Pertanian Lapangan (PPL) setempat.</p>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Navigasi bawah">
+    <div class="mobile-nav-inner">
+      <a href="index.html" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        <span>Beranda</span>
+      </a>
+      <a href="periksa.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg>
+        <span>Periksa</span>
+      </a>
+      <a href="panduan.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <span>Panduan</span>
+      </a>
+      <a href="catatan.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+        <span>Catatan</span>
+      </a>
+    </div>
+  </nav>
+  <script src="js/sw-register.js"></script>
+</body>
+</html>

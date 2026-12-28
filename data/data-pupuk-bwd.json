@@ -1,0 +1,66 @@
+{
+  "nama": "Bagan Warna Daun (BWD) untuk nitrogen padi",
+  "peringatan": "Warna layar HP tidak sama dengan kartu BWD fisik. Gunakan kartu BWD asli untuk keputusan dosis; website hanya memandu pencatatan skala.",
+  "cara_ukur": [
+    "Pilih acak minimal 10 rumpun sehat dan seragam",
+    "Ambil daun teratas termuda yang membuka penuh",
+    "Bandingkan bagian tengah daun dengan panel BWD di tempat teduh/tidak menghadap matahari",
+    "Bila di antara dua skala gunakan rata-rata, mis. 3,5",
+    "Ukur tiap 7-10 hari mulai sekitar 21-28 HST sampai sekitar 50 HST/primordia; hibrida/PTB sampai 10% berbunga sesuai panduan"
+  ],
+  "pupuk_dasar": {
+    "urea_kg_per_ha": [
+      50,
+      75
+    ],
+    "waktu": "sebelum 14 HST",
+    "catatan": "BWD belum digunakan pada pemupukan dasar ini."
+  },
+  "ambang_kritis": 4,
+  "keputusan_real_time": {
+    "skala_kurang_dari_4": "Beri urea susulan sesuai target hasil",
+    "target_hasil_ton_gkg_per_ha": {
+      "5": 50,
+      "6": 75,
+      "7": 100,
+      "8": 125
+    },
+    "satuan": "kg urea/ha",
+    "catatan": "Tambahan 25 kg urea/ha untuk tiap kenaikan target 1 ton/ha di atas 5 ton/ha, bila hara lain optimum."
+  },
+  "keputusan_waktu_tetap": [
+    {
+      "skala": "<=3",
+      "urea_kg_per_ha_target_5_ton": 75
+    },
+    {
+      "skala": "mendekati 4",
+      "urea_kg_per_ha_target_5_ton": 50
+    },
+    {
+      "skala": "4 sampai mendekati 5",
+      "urea_kg_per_ha_target_5_ton": 0,
+      "catatan": "Tambah 50 kg/ha hanya untuk target di atas 6 ton/ha sesuai panduan."
+    }
+  ],
+  "sumber": [
+    {
+      "judul": "Bagan Warna Daun untuk Pemupukan Padi",
+      "penerbit": "Balai Besar Penelitian Tanaman Padi/Badan Litbang Pertanian (salinan dokumen)",
+      "url": "https://id.scribd.com/document/571168658/bwd",
+      "tahun": null
+    },
+    {
+      "judul": "Informasi Pertanian Terstandar Agroekosistem Iklim Basah",
+      "penerbit": "BPSIP Kalimantan Tengah, Kementerian Pertanian RI",
+      "url": "https://kalteng.brmp.pertanian.go.id/storage/assets/uploads/publikasi/0e40RTxl6D1xh3aNPGkt83yb1j5fzuYEkt50mzVq.pdf",
+      "tahun": 2023
+    },
+    {
+      "judul": "Leaf Color Chart",
+      "penerbit": "IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/step-by-step-production/growth/soil-fertility/leaf-color-chart",
+      "tahun": null
+    }
+  ]
+}

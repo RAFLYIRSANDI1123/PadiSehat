@@ -1,0 +1,703 @@
+[
+  {
+    "id": "blas-daun",
+    "nama": "Blas daun",
+    "kategori": "penyakit jamur",
+    "penyebab": "Jamur Magnaporthe oryzae (Pyricularia oryzae)",
+    "fase": [
+      "persemaian",
+      "vegetatif",
+      "anakan maksimum"
+    ],
+    "gejala_khas": [
+      "Bercak belah ketupat/gelendong di daun, tengah putih keabu-abuan, tepi cokelat kemerahan",
+      "Bercak membesar dan menyatu, daun mengering pada serangan berat"
+    ],
+    "gejala_pembeda": [
+      "Bercak memanjang runcing di kedua ujung; berbeda dari bercak cokelat yang lebih bulat dengan halo kuning"
+    ],
+    "kondisi_pendukung": [
+      "Embun/daun basah lama, hujan gerimis, suhu sejuk, nitrogen berlebihan, varietas rentan"
+    ],
+    "pengendalian_budaya": [
+      "Varietas tahan dan pergiliran varietas",
+      "Pemupukan berimbang, hindari N berlebihan",
+      "Sanitasi jerami/sisa tanaman sakit, benih sehat"
+    ],
+    "pengendalian_hayati": [
+      "Agens hayati terdaftar sesuai anjuran setempat, mis. Paenibacillus polymyxa pada program resmi"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Fungisida sistemik golongan triazol/strobilurin atau bahan aktif terdaftar lain untuk blas. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Benih sehat/perlakuan benih sesuai label",
+      "Tanam serempak",
+      "Jarak tanam tidak terlalu rapat"
+    ],
+    "tanda_bahaya": [
+      "Bercak menyatu luas, tanaman muda mati, atau gejala naik ke leher malai — hubungi POPT/penyuluh segera"
+    ],
+    "sumber": [
+      {
+        "judul": "Kendalikan Penyakit Padi dengan Tepat, Kunci Sukses Cegah Gagal Panen",
+        "penerbit": "Pustaka BPPSDMP, Kementerian Pertanian RI",
+        "url": "https://pustaka.bppsdmp.pertanian.go.id/info-literasi/info-literasi-kendalikan-penyakit-padi-dengan-tepat-kunci-sukses-cegah-gagal-panen",
+        "tahun": 2026
+      },
+      {
+        "judul": "Blast (leaf and collar)",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/blast-leaf-collar",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/blas-daun.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "blas-leher",
+    "nama": "Blas leher / busuk leher malai",
+    "kategori": "penyakit jamur",
+    "penyebab": "Jamur Magnaporthe oryzae (Pyricularia oryzae)",
+    "fase": [
+      "bunting",
+      "berbunga",
+      "pengisian bulir"
+    ],
+    "gejala_khas": [
+      "Leher malai cokelat kehitaman dan membusuk",
+      "Malai patah/menunduk, bulir hampa atau terisi sebagian"
+    ],
+    "gejala_pembeda": [
+      "Serangan pada leher/buku malai, bukan sekadar bercak daun; bulir hampa disertai leher menghitam"
+    ],
+    "kondisi_pendukung": [
+      "Kelembapan tinggi/embun saat malai keluar, nitrogen berlebihan, varietas rentan, sumber inokulum dari blas daun"
+    ],
+    "pengendalian_budaya": [
+      "Varietas tahan",
+      "Pemupukan N-K berimbang",
+      "Sanitasi sisa tanaman sakit"
+    ],
+    "pengendalian_hayati": [
+      "Agens hayati terdaftar sesuai anjuran setempat"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Fungisida terdaftar untuk blas pada fase anakan maksimum/awal berbunga bila dianjurkan POPT. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Kendalikan blas daun sejak awal",
+      "Hindari N berlebihan menjelang generatif"
+    ],
+    "tanda_bahaya": [
+      "Banyak malai berleher hitam/hampa dalam hamparan — laporkan ke POPT, jangan hanya menyemprot tanpa diagnosis"
+    ],
+    "sumber": [
+      {
+        "judul": "Kendalikan Penyakit Padi dengan Tepat, Kunci Sukses Cegah Gagal Panen",
+        "penerbit": "Pustaka BPPSDMP, Kementerian Pertanian RI",
+        "url": "https://pustaka.bppsdmp.pertanian.go.id/info-literasi/info-literasi-kendalikan-penyakit-padi-dengan-tepat-kunci-sukses-cegah-gagal-panen",
+        "tahun": 2026
+      },
+      {
+        "judul": "Panduan Lengkap Budi Daya Pertanian Modern Advanced Agriculture System (PM AAS)",
+        "penerbit": "BRMP Serealia, Kementerian Pertanian RI",
+        "url": "https://serealia.brmp.pertanian.go.id/berita/panduan-lengkap-budi-daya-pertanian-modern-advanced-agriculture-system-pm-aas",
+        "tahun": 2026
+      }
+    ],
+    "foto_contoh": "assets/images/blas-leher.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "hawar-daun-bakteri",
+    "nama": "Hawar daun bakteri (HDB) / kresek",
+    "kategori": "penyakit bakteri",
+    "penyebab": "Bakteri Xanthomonas oryzae pv. oryzae",
+    "fase": [
+      "persemaian",
+      "vegetatif",
+      "anakan maksimum",
+      "berbunga"
+    ],
+    "gejala_khas": [
+      "Daun menguning/kemerahan dari tepi atau ujung, bergelombang, lalu abu-abu dan kering",
+      "Tanaman muda daun menggulung, layu, kerdil, mati (kresek)",
+      "Lendir bakteri seperti embun susu pada lesi muda di pagi hari"
+    ],
+    "gejala_pembeda": [
+      "Kresek dapat mirip sundep penggerek; pangkal bibit kresek yang dipencet mengeluarkan lendir kekuningan dan tanaman sukar dicabut"
+    ],
+    "kondisi_pendukung": [
+      "Hujan lebat/angin, kelembapan tinggi, genangan terus-menerus, luka daun, nitrogen tinggi, varietas rentan"
+    ],
+    "pengendalian_budaya": [
+      "Varietas tahan",
+      "Benih sehat, tidak memotong ujung bibit",
+      "Jarak tanam tidak rapat, drainase baik, pengairan berselang",
+      "Pemupukan nitrogen sesuai takaran"
+    ],
+    "pengendalian_hayati": [
+      "Paenibacillus polymyxa atau agens hayati terdaftar sesuai anjuran resmi"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Bakterisida terdaftar hanya bila dianjurkan berdasarkan pengamatan/POPT; fungisida biasa tidak mengendalikan bakteri. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Sanitasi gulma inang dan sisa tanaman",
+      "Tanam serempak dan pergiliran varietas"
+    ],
+    "tanda_bahaya": [
+      "Kresek menyebar cepat pada tanaman muda atau daun kering meluas setelah hujan/angin — hubungi POPT"
+    ],
+    "sumber": [
+      {
+        "judul": "Kendalikan Penyakit Padi dengan Tepat, Kunci Sukses Cegah Gagal Panen",
+        "penerbit": "Pustaka BPPSDMP, Kementerian Pertanian RI",
+        "url": "https://pustaka.bppsdmp.pertanian.go.id/info-literasi/info-literasi-kendalikan-penyakit-padi-dengan-tepat-kunci-sukses-cegah-gagal-panen",
+        "tahun": 2026
+      },
+      {
+        "judul": "Bacterial blight",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/bacterial-blight",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/hawar-daun-bakteri.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "tungro",
+    "nama": "Tungro",
+    "kategori": "penyakit virus",
+    "penyebab": "Kombinasi virus tungro (RTBV dan RTSV), ditularkan wereng daun hijau Nephotettix spp.",
+    "fase": [
+      "semua fase, terberat bila terinfeksi muda"
+    ],
+    "gejala_khas": [
+      "Tanaman kerdil, anakan berkurang",
+      "Daun kuning-oranye dari ujung ke bawah, kadang bercak karat",
+      "Malai kecil, bulir hampa/terisi sebagian, berbunga terlambat"
+    ],
+    "gejala_pembeda": [
+      "Dapat mirip kekurangan nitrogen/seng atau stres air; tungro disertai kerdil jelas, perubahan warna oranye, dan keberadaan wereng hijau/sumber singgang"
+    ],
+    "kondisi_pendukung": [
+      "Populasi wereng hijau tinggi, singgang/gulma inang, tanam tidak serempak, varietas rentan"
+    ],
+    "pengendalian_budaya": [
+      "Varietas tahan tungro/wereng hijau",
+      "Tanam serempak dan awal",
+      "Bersihkan singgang dan gulma inang",
+      "Cabut dan benamkan tanaman bergejala sesuai anjuran"
+    ],
+    "pengendalian_hayati": [
+      "Lestarikan musuh alami wereng hijau; hindari insektisida spektrum luas tanpa ambang"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Tidak ada obat penyembuh virus. Insektisida hanya untuk vektor di daerah endemis/ambang resmi dan produk terdaftar. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Pergiliran tanaman bukan inang",
+      "Jangan menanam berurutan tanpa jeda di daerah endemis"
+    ],
+    "tanda_bahaya": [
+      "Kerdil dan menguning menyebar dari petak ke petak — segera laporkan ke POPT untuk konfirmasi"
+    ],
+    "sumber": [
+      {
+        "judul": "Kendalikan Penyakit Padi dengan Tepat, Kunci Sukses Cegah Gagal Panen",
+        "penerbit": "Pustaka BPPSDMP, Kementerian Pertanian RI",
+        "url": "https://pustaka.bppsdmp.pertanian.go.id/info-literasi/info-literasi-kendalikan-penyakit-padi-dengan-tepat-kunci-sukses-cegah-gagal-panen",
+        "tahun": 2026
+      },
+      {
+        "judul": "Tungro",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/tungro",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/tungro.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "hawar-pelepah",
+    "nama": "Hawar pelepah",
+    "kategori": "penyakit jamur",
+    "penyebab": "Jamur Rhizoctonia solani",
+    "fase": [
+      "anakan",
+      "anakan maksimum",
+      "bunting",
+      "pengisian awal"
+    ],
+    "gejala_khas": [
+      "Bercak oval hijau keabu-abuan 1-3 cm pada pelepah dekat permukaan air/tanah",
+      "Bercak membesar, tengah abu-abu putih tepi cokelat, naik ke daun atas",
+      "Sklerotia dapat ditemukan pada lesi"
+    ],
+    "gejala_pembeda": [
+      "Lesi khas mulai di pelepah bawah dekat air; periksa lesi tidak beraturan dan sklerotia untuk membedakan dari busuk batang/penggerek"
+    ],
+    "kondisi_pendukung": [
+      "Suhu 28-32°C, kelembapan kanopi 85-100%, nitrogen tinggi, tanaman rapat"
+    ],
+    "pengendalian_budaya": [
+      "Pemupukan sesuai kebutuhan",
+      "Kerapatan/jarak tanam wajar",
+      "Kendali gulma pematang",
+      "Keringkan lahan lebih awal bila sesuai fase dan anjuran"
+    ],
+    "pengendalian_hayati": [
+      "Agens hayati terdaftar sesuai anjuran setempat"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Fungisida terdaftar untuk hawar pelepah hanya bila keparahan dan anjuran POPT mendukung. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Sanitasi sisa tanaman",
+      "Hindari N berlebihan dan tanam terlalu rapat"
+    ],
+    "tanda_bahaya": [
+      "Lesi naik sampai daun bendera atau anakan muda mati meluas"
+    ],
+    "sumber": [
+      {
+        "judul": "Sheath blight",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/sheath-blight",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/hawar-pelepah.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "bercak-cokelat",
+    "nama": "Bercak cokelat",
+    "kategori": "penyakit jamur",
+    "penyebab": "Jamur Bipolaris oryzae (Helminthosporium oryzae)",
+    "fase": [
+      "semua fase, kritis anakan maksimum sampai masak"
+    ],
+    "gejala_khas": [
+      "Bercak bulat-oval cokelat pada daun, tengah cokelat muda/abu-abu tepi cokelat kemerahan",
+      "Bercak juga pada pelepah, cabang malai, dan gabah; gabah berbintik"
+    ],
+    "gejala_pembeda": [
+      "Bercak lebih bulat dan cokelat, sering halo kuning; blas lebih memanjang runcing"
+    ],
+    "kondisi_pendukung": [
+      "Kelembapan 86-100%, daun basah 8-24 jam, tanah miskin hara/tidak tergenang, stres tanaman"
+    ],
+    "pengendalian_budaya": [
+      "Perbaiki kesuburan tanah dan pemupukan berimbang",
+      "Varietas tahan",
+      "Benih sehat"
+    ],
+    "pengendalian_hayati": [
+      "Agens hayati terdaftar sesuai anjuran setempat"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Fungisida perlakuan benih terdaftar, mis. golongan yang disebut IRRI (iprodione/propiconazole/azoxystrobin/trifloxystrobin/carbendazim) hanya produk terdaftar di Indonesia. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Uji/monitor hara tanah",
+      "Sanitasi benih dan sisa tanaman"
+    ],
+    "tanda_bahaya": [
+      "Bercak membunuh daun luas atau gabah berbintik banyak menjelang panen"
+    ],
+    "sumber": [
+      {
+        "judul": "Brown spot",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/bercak-cokelat.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "busuk-batang",
+    "nama": "Busuk batang",
+    "kategori": "penyakit jamur",
+    "penyebab": "Jamur Magnaporthe salvinii (Sclerotium oryzae)",
+    "fase": [
+      "anakan akhir",
+      "keluar malai",
+      "pengisian bulir"
+    ],
+    "gejala_khas": [
+      "Bercak hitam kecil pada pelepah luar dekat garis air membesar ke batang",
+      "Jaringan membusuk, sklerotia hitam keras di dalam/luar pelepah dan batang",
+      "Batang lemah, rebah, malai hampa"
+    ],
+    "gejala_pembeda": [
+      "Sklerotia hitam keras dan busuk batang dekat air membedakan dari hawar pelepah"
+    ],
+    "kondisi_pendukung": [
+      "Sklerotia di sisa tanaman/tanah, luka serangga, nitrogen berlebih, kalium kurang, tanaman rapat"
+    ],
+    "pengendalian_budaya": [
+      "Bajak dan kelola jerami/tunggul terinfeksi",
+      "Drainase/keringkan berkala sesuai fase",
+      "Pemupukan N-K seimbang dan bertahap",
+      "Varietas tidak mudah rebah"
+    ],
+    "pengendalian_hayati": [
+      "Lestarikan musuh alami hama peluka batang"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Fungisida umumnya tidak selalu ekonomis; hanya produk terdaftar dan anjuran POPT. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Rotasi tanaman bukan padi bila memungkinkan",
+      "Hindari aliran air dari petak terinfeksi ke petak sehat"
+    ],
+    "tanda_bahaya": [
+      "Batang busuk dan rebah meluas saat pengisian bulir"
+    ],
+    "sumber": [
+      {
+        "judul": "Rice stem rot (430)",
+        "penerbit": "Pacific Pests, Pathogens & Weeds (berdasarkan IRRI Rice Knowledge Bank)",
+        "url": "https://apps.lucidcentral.org/pppw_v11/pdf/web_full/rice_stem_rot_430.pdf",
+        "tahun": 2022
+      },
+      {
+        "judul": "Stem Rot of Rice",
+        "penerbit": "UC Statewide IPM Program",
+        "url": "https://ipm.ucanr.edu/agriculture/rice/stem-rot-of-rice/",
+        "tahun": 2024
+      }
+    ],
+    "foto_contoh": "assets/panduan/busuk-batang.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik, bukan dataset diagnosis terverifikasi ahli.",
+    "alt_foto": "Foto contoh Busuk batang"
+  },
+  {
+    "id": "wereng-cokelat",
+    "nama": "Wereng batang cokelat",
+    "kategori": "hama serangga",
+    "penyebab": "Nilaparvata lugens",
+    "fase": [
+      "persemaian",
+      "vegetatif",
+      "generatif"
+    ],
+    "gejala_khas": [
+      "Wereng cokelat/nimfa berkumpul di pangkal rumpun",
+      "Daun kuning-oranye lalu cokelat kering (hopperburn)",
+      "Embun madu dan jelaga di pangkal tanaman"
+    ],
+    "gejala_pembeda": [
+      "Periksa serangga di pangkal batang dan jelaga; juga vektor kerdil rumput/kerdil hampa"
+    ],
+    "kondisi_pendukung": [
+      "Genangan terus-menerus, lembap/ternaungi, nitrogen tinggi, insektisida membunuh musuh alami, tanam tidak serempak"
+    ],
+    "pengendalian_budaya": [
+      "Tanam serempak",
+      "Varietas tahan wereng",
+      "Pemantauan light trap dan rumpun",
+      "Pemupukan berimbang"
+    ],
+    "pengendalian_hayati": [
+      "Lestarikan laba-laba, kepik mirid, parasitoid telur; bebek dapat membantu pada kondisi sesuai"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Ambang resmi PM-AAS: kendali bila 3-5 ekor/rumpun vegetatif atau 5-7 ekor/rumpun generatif. Bahan aktif yang disebut: triflumezopyrim, pymetrozine, dinotefuran. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Jangan menyemprot preventif spektrum luas",
+      "Selesaikan pengendalian generasi awal"
+    ],
+    "tanda_bahaya": [
+      "Hopperburn meluas atau populasi naik cepat antar pengamatan — hubungi POPT"
+    ],
+    "sumber": [
+      {
+        "judul": "Panduan Lengkap Budi Daya Pertanian Modern Advanced Agriculture System (PM AAS)",
+        "penerbit": "BRMP Serealia, Kementerian Pertanian RI",
+        "url": "https://serealia.brmp.pertanian.go.id/berita/panduan-lengkap-budi-daya-pertanian-modern-advanced-agriculture-system-pm-aas",
+        "tahun": 2026
+      },
+      {
+        "judul": "Planthopper",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/planthopper",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/wereng-cokelat.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "penggerek-batang",
+    "nama": "Penggerek batang padi",
+    "kategori": "hama serangga",
+    "penyebab": "Larva ngengat penggerek batang (Scirpophaga spp. dan spesies setempat)",
+    "fase": [
+      "persemaian",
+      "vegetatif",
+      "generatif"
+    ],
+    "gejala_khas": [
+      "Sundep: pucuk/anakan layu dan mati pada fase vegetatif",
+      "Beluk: malai putih hampa pada fase generatif",
+      "Kelompok telur pada daun dan lubang gerek batang"
+    ],
+    "gejala_pembeda": [
+      "Sundep tanaman mudah dicabut dan ada larva/lubang; kresek mengeluarkan lendir bakteri"
+    ],
+    "kondisi_pendukung": [
+      "Tanam tidak serempak, sisa tunggul, populasi ngengat, musuh alami rendah"
+    ],
+    "pengendalian_budaya": [
+      "Tanam serempak dan atur waktu tanam",
+      "Musnahkan kelompok telur",
+      "Sanitasi tunggul"
+    ],
+    "pengendalian_hayati": [
+      "Parasitoid Trichogramma japonicum sesuai program resmi setempat; lestarikan musuh alami"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Bahan aktif yang disebut panduan resmi: spinetoram, klorantraniliprol, dimehipo pada fase generatif; karbofuran disebut pada panduan vegetatif. Periksa status pendaftaran dan label terbaru. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Pemantauan ngengat/kelompok telur",
+      "Jangan terlambat sampai larva masuk batang dalam"
+    ],
+    "tanda_bahaya": [
+      "Sundep/beluk meningkat cepat atau banyak kelompok telur menetas"
+    ],
+    "sumber": [
+      {
+        "judul": "Panduan Lengkap Budi Daya Pertanian Modern Advanced Agriculture System (PM AAS)",
+        "penerbit": "BRMP Serealia, Kementerian Pertanian RI",
+        "url": "https://serealia.brmp.pertanian.go.id/berita/panduan-lengkap-budi-daya-pertanian-modern-advanced-agriculture-system-pm-aas",
+        "tahun": 2026
+      }
+    ],
+    "foto_contoh": "assets/images/penggerek-batang.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "keong-mas",
+    "nama": "Keong mas",
+    "kategori": "hama moluska",
+    "penyebab": "Pomacea canaliculata dan Pomacea maculata",
+    "fase": [
+      "pratanam",
+      "tanam muda sampai sekitar 30 HST",
+      "tabela awal"
+    ],
+    "gejala_khas": [
+      "Bibit terpotong di pangkal, rumpun hilang",
+      "Daun/batang muda terpotong",
+      "Telur merah muda cerah pada batang/pematang"
+    ],
+    "gejala_pembeda": [
+      "Keong besar cangkang cokelat keruh, daging kuning-oranye/merah muda keemasan, telur merah muda"
+    ],
+    "kondisi_pendukung": [
+      "Air tergenang, bibit muda, saluran/pematang menjadi tempat bertelur"
+    ],
+    "pengendalian_budaya": [
+      "Kumpulkan dan musnahkan keong serta telur",
+      "Keringkan lahan sesaat pada fase aman",
+      "Saringan pada pintu air",
+      "Tanam bibit lebih tua/kuat bila sesuai"
+    ],
+    "pengendalian_hayati": [
+      "Bebek digembalakan setelah tanaman cukup besar atau pascapanen"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Pestisida nabati/kimia terdaftar untuk keong mas hanya bila perlu. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Bersihkan saluran dan pematang",
+      "Pantau 10 hari pertama setelah tanam pindah/21 hari tabela basah"
+    ],
+    "tanda_bahaya": [
+      "Rumpun hilang meluas dalam semalam pada tanaman muda"
+    ],
+    "sumber": [
+      {
+        "judul": "Panduan Lengkap Budi Daya Pertanian Modern Advanced Agriculture System (PM AAS)",
+        "penerbit": "BRMP Serealia, Kementerian Pertanian RI",
+        "url": "https://serealia.brmp.pertanian.go.id/berita/panduan-lengkap-budi-daya-pertanian-modern-advanced-agriculture-system-pm-aas",
+        "tahun": 2026
+      },
+      {
+        "judul": "Golden Apple Snail",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/golden-apple-snail",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/keong-mas.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "tikus-sawah",
+    "nama": "Tikus sawah",
+    "kategori": "hama vertebrata",
+    "penyebab": "Rattus argentiventer dan spesies tikus sawah setempat",
+    "fase": [
+      "semua fase, kritis awal dan menjelang panen"
+    ],
+    "gejala_khas": [
+      "Batang terpotong/ditarik, rumpun rusak",
+      "Jejak, liang di pematang, sisa potongan batang",
+      "Malai/bulir dimakan saat masak"
+    ],
+    "gejala_pembeda": [
+      "Potongan batang dan liang/jejak tikus; kerusakan sering mengelompok dekat pematang/habitat"
+    ],
+    "kondisi_pendukung": [
+      "Pematang bersemak, tanam tidak serempak, makanan dan tempat berlindung tersedia, populasi berkembang sebelum musim tanam"
+    ],
+    "pengendalian_budaya": [
+      "Sanitasi habitat dan pematang",
+      "Gropyok massal terkoordinasi",
+      "Trap Barrier System dengan tanaman perangkap di daerah endemik",
+      "Tanam serempak"
+    ],
+    "pengendalian_hayati": [
+      "Lestarikan burung hantu/predator alami sesuai program setempat"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Rodentisida terdaftar hanya terkoordinasi dan sesuai label; jauhkan dari anak, ternak, dan sumber air. Hanya bila ambang/anjuran POPT terpenuhi; gunakan produk terdaftar untuk padi dan sasaran ini, ikuti label (dosis, waktu, APD, masa tunggu). Website tidak menetapkan dosis."
+    ],
+    "pencegahan": [
+      "Mulai pengendalian sebelum siklus berkembang biak dan sebelum tanam",
+      "Bersihkan liang dan semak pematang"
+    ],
+    "tanda_bahaya": [
+      "Kerusakan meluas cepat atau liang aktif banyak — koordinasikan pengendalian hamparan dengan POPT/kelompok tani"
+    ],
+    "sumber": [
+      {
+        "judul": "Panduan Lengkap Budi Daya Pertanian Modern Advanced Agriculture System (PM AAS)",
+        "penerbit": "BRMP Serealia, Kementerian Pertanian RI",
+        "url": "https://serealia.brmp.pertanian.go.id/berita/panduan-lengkap-budi-daya-pertanian-modern-advanced-agriculture-system-pm-aas",
+        "tahun": 2026
+      },
+      {
+        "judul": "Pests and diseases",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.Knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/tikus-sawah.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "kekurangan-nitrogen",
+    "nama": "Kekurangan nitrogen",
+    "kategori": "kekurangan hara",
+    "penyebab": "Pasokan nitrogen tanah/pupuk tidak mencukupi kebutuhan tanaman",
+    "fase": [
+      "anakan",
+      "primordia",
+      "semua fase vegetatif"
+    ],
+    "gejala_khas": [
+      "Daun tua hijau kekuningan, ujung klorosis",
+      "Tanaman kerdil, anakan sedikit",
+      "Daun sempit, pendek, tegak, hijau kekuningan; petak tampak kekuningan"
+    ],
+    "gejala_pembeda": [
+      "Daun tua terkena lebih dulu; kekurangan sulfur cenderung daun muda/semua daun. Tungro disertai kerdil dan warna oranye serta vektor"
+    ],
+    "kondisi_pendukung": [
+      "Tanah bahan organik rendah, pemupukan kurang/tidak tepat waktu, target hasil tinggi"
+    ],
+    "pengendalian_budaya": [
+      "Ukur Bagan Warna Daun dan beri N susulan sesuai panduan resmi",
+      "Pemupukan bertahap dan berimbang",
+      "Kelola bahan organik/jerami"
+    ],
+    "pengendalian_hayati": [
+      "Tidak relevan; fokus hara dan kesehatan tanah"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Bukan pestisida. Pupuk nitrogen/urea sesuai BWD, rekomendasi setempat, dan label pupuk."
+    ],
+    "pencegahan": [
+      "Monitor warna daun tiap 7-10 hari pada fase yang dianjurkan",
+      "Catat riwayat pupuk"
+    ],
+    "tanda_bahaya": [
+      "Kuning meluas disertai kerdil berat atau tidak membaik setelah pemupukan tepat — periksa hara lain/penyakit bersama penyuluh"
+    ],
+    "sumber": [
+      {
+        "judul": "Nitrogen deficiency",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/decision-tools/rice-doctor/rice-doctor-fact-sheets/item/nitrogen-deficiency?category_id=345",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/images/kekurangan-nitrogen.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik di assets/SUMBER_FOTO.csv, bukan dataset diagnosis terverifikasi ahli."
+  },
+  {
+    "id": "kelebihan-nitrogen",
+    "nama": "Kelebihan nitrogen",
+    "kategori": "kelebihan hara",
+    "penyebab": "Pemberian nitrogen melebihi kebutuhan/target hasil",
+    "fase": [
+      "vegetatif",
+      "generatif",
+      "menjelang panen"
+    ],
+    "gejala_khas": [
+      "Tanaman terlalu hijau dan rimbun",
+      "Batang tipis/lemah, mudah rebah saat berbunga-pengisian",
+      "Lebih rentan blas, HDB, hawar pelepah, dan serangga"
+    ],
+    "gejala_pembeda": [
+      "Riwayat urea tinggi dan BWD skala tinggi; kekurangan fosfor juga hijau gelap tetapi kerdil dan anakan sedikit"
+    ],
+    "kondisi_pendukung": [
+      "Pupuk N murah/berlebihan, dosis tidak disesuaikan target hasil dan waktu aplikasi"
+    ],
+    "pengendalian_budaya": [
+      "Tunda/hentikan N susulan sampai BWD menunjukkan perlu",
+      "Seimbangkan K dan hara lain sesuai rekomendasi",
+      "Atur jarak tanam dan air"
+    ],
+    "pengendalian_hayati": [
+      "Lestarikan musuh alami; hindari semprotan preventif"
+    ],
+    "pengendalian_kimia_bahan_aktif": [
+      "Bukan pestisida. Jangan menambah urea; kendalikan penyakit/hama hanya berdasarkan diagnosis dan ambang."
+    ],
+    "pencegahan": [
+      "Gunakan BWD dan catat dosis",
+      "Beri N bertahap sesuai kebutuhan"
+    ],
+    "tanda_bahaya": [
+      "Tanaman rebah meluas atau penyakit daun meningkat pada tanaman sangat rimbun"
+    ],
+    "sumber": [
+      {
+        "judul": "Nitrogen excess",
+        "penerbit": "IRRI Rice Knowledge Bank",
+        "url": "http://knowledgebank.irri.org/training/fact-sheets/nutrient-management/deficiencies-and-toxicities-fact-sheet/item/nitrogen-excess?tmpl=component&print=1",
+        "tahun": null
+      }
+    ],
+    "foto_contoh": "assets/panduan/kelebihan-nitrogen.jpg",
+    "catatan_foto": "Foto contoh dari sumber publik, bukan dataset diagnosis terverifikasi ahli.",
+    "alt_foto": "Foto contoh Kelebihan nitrogen"
+  }
+]

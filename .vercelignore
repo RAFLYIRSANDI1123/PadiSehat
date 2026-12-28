@@ -1,0 +1,6 @@
+﻿# Bahan kerja/dokumen (tidak perlu di-deploy sebagai website)
+docs/
+.env
+.env.*
+*.log
+tmp-*.png

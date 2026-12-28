@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Periksa Foto Padi — PadiSehat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2F0E6',
+        'on-primary-container': '#123820',
+        'secondary': '#7F5700',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFF1CE',
+        'on-secondary-container': '#432C00',
+        'tertiary': '#623A1B',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F7EAE0',
+        'on-tertiary-container': '#482407',
+        'accent-lime': '#A6D854',
+        'on-accent-lime': '#122318',
+        'accent-gold': '#F2C138',
+        'on-accent-gold': '#1F1600',
+        'water-blue': '#026AA2',
+        'on-water-blue': '#FFFFFF',
+        'water-container': '#E0F2FE',
+        'on-water-container': '#074267',
+        'success': '#1B5E34',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A5B04',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'surface': '#F6F8F4',
+        'on-surface': '#121E16',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF3EC',
+        'surface-container': '#E5ECE2',
+        'surface-container-high': '#DAE4D6',
+        'on-surface-variant': '#3C4A41',
+        'outline': '#5D6B61',
+        'outline-variant': '#CFD9CD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 300; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header Navigasi Utama -->
+  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+    <div class="max-w-[1240px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-10 h-10 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">eco</span>
+        </span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">PadiSehat</span>
+      </a>
+
+      <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Beranda</span>
+        </a>
+        <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">
+          <span data-design-text-token="label-lg">Periksa Padi</span>
+        </a>
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Panduan</span>
+        </a>
+        <a href="../beranda-desktop/BerandaDesktop.html#jadwal-sawah" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Catatan Sawah</span>
+        </a>
+      </nav>
+
+      <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:opacity-90 transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Periksa Padi Saya</span>
+        <span class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime inline-flex items-center justify-center" aria-hidden="true">
+          <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1240px] w-full mx-auto px-gutter-lg py-gutter-xl">
+    <!-- Bar Kembali & Langkah -->
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="inline-flex items-center gap-gutter-sm min-h-[48px] px-gutter-md rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface hover:border-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Kembali ke Beranda</span>
+      </a>
+      <span data-design-text-token="label-md" class="font-label text-label-md text-primary bg-primary-container px-gutter-md py-gutter-xs rounded-full">
+        Langkah 1 dari 3 • Siapkan Foto Padi
+      </span>
+    </div>
+
+    <div class="grid grid-cols-12 gap-gutter-xl items-start">
+      <!-- Kolom Kiri: Pratinjau Foto & Tombol Kamera/Galeri -->
+      <section class="col-span-7 bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+            Foto bagian padi yang bermasalah
+          </h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant mt-1">
+            Ambil foto langsung dari kamera atau pilih foto yang sudah tersimpan di galeri HP Anda.
+          </p>
+        </div>
+
+        <!-- Area Pratinjau Foto -->
+        <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low relative">
+          <img id="preview-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrDMSaU46wu1IRGJVebd7UpudFO0PvlfJCpageWPcnSE4f0WhlIAwAuq11_ETHHtR_TnXhKzbziEerAbRCFS61dhQ4AU6sn9UDcNmY71VUJGyvY9T6nFFI5JX5eHPfq_8bzsXD1pXxCO1wmnuMuLqZefOB1wSc0Y5RdsjDsCMHbuO5izrmccq5A9Y8fFjgkD9QB9mzfSMf8u9AjXh8fNg1XRSIeIHUwFG61ZUHYuzgtu9GzmNRzMFUK1O437A-g" alt="Pratinjau foto daun padi yang dipegang petani di sawah" class="w-full h-[360px] object-cover">
+          <div class="p-gutter-md bg-surface-container-lowest border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-success" aria-hidden="true">check_circle</span>
+              <span id="preview-status" data-design-text-token="body-md" class="text-body-md text-on-surface">Contoh foto siap diperiksa (cahaya cukup &amp; fokus jelas)</span>
+            </div>
+            <button type="button" id="btn-ganti-contoh" class="font-label text-label-md text-primary underline">
+              Ganti contoh
+            </button>
+          </div>
+        </div>
+
+        <!-- Tombol Kamera & Galeri Besar -->
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <label for="input-kamera" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="cursor-pointer inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-accent-lime text-on-accent-lime hover:opacity-90 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Buka Kamera</span>
+            <input id="input-kamera" type="file" accept="image/*" capture="environment" class="sr-only">
+          </label>
+
+          <label for="input-galeri" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="cursor-pointer inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest border border-outline text-on-surface hover:bg-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">photo_library</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pilih dari Galeri</span>
+            <input id="input-galeri" type="file" accept="image/*" class="sr-only">
+          </label>
+        </div>
+
+        <!-- Lanjut ke Pertanyaan Gejala -->
+        <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+            Tidak ada foto? Anda tetap bisa lanjut menjawab pertanyaan gejala.
+          </p>
+          <a href="../pertanyaan-gejala-desktop/PertanyaanGejalaDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:opacity-90 transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Lanjut ke Pertanyaan</span>
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Kolom Kanan: 4 Panduan Memotret yang Jelas -->
+      <aside class="col-span-5 bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary">PANDUAN MEMOTRET</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1">
+            Agar pemeriksaan lebih akurat
+          </h2>
+        </div>
+
+        <ul class="flex flex-col gap-gutter-md">
+          <li class="bg-surface-container-low rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">center_focus_strong</span>
+            </span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">1. Foto daun dari dekat</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Dekatkan kamera sekitar sejengkal (15 sampai 20 cm) dari bercak atau hama.</p>
+            </div>
+          </li>
+
+          <li class="bg-surface-container-low rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-accent-gold text-on-accent-gold inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">wb_sunny</span>
+            </span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">2. Cahaya cukup &amp; jangan membelakangi matahari</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Pastikan bayangan badan Anda tidak menutupi daun padi.</p>
+            </div>
+          </li>
+
+          <li class="bg-surface-container-low rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">pan_tool</span>
+            </span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">3. Tidak buram atau goyang</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Pegang pangkal daun dengan satu tangan bila angin sawah kencang.</p>
+            </div>
+          </li>
+
+          <li class="bg-surface-container-low rounded-lg p-gutter-md flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">eco</span>
+            </span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">4. Sertakan bagian daun sehat</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Tunjukkan batas antara daun yang sakit dan hijau sehat agar mudah dibandingkan.</p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer Konsisten -->
+  <footer class="bg-primary text-on-primary mt-auto">
+    <div class="max-w-[1240px] mx-auto px-gutter-lg py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[24px] text-accent-lime" aria-hidden="true">eco</span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg">PadiSehat</span>
+        </div>
+        <p data-design-text-token="body-md" class="text-body-md text-on-primary/85">
+          Sumber acuan: Kementerian Pertanian Republik Indonesia &amp; International Rice Research Institute (IRRI).
+        </p>
+      </div>
+      <p data-design-text-token="label-md" class="font-label text-label-md text-on-primary/90">
+        Untuk tanda bahaya berat, segera hubungi Penyuluh Pertanian Lapangan (PPL) setempat.
+      </p>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="8df7145ef494eb51===../../images/petani_periksa_daun.jpg|||48b1277514ca36eb===../../images/gejala_blas_daun.jpg|||f454954bbd6c3289===../../images/gejala_wereng_cokelat.jpg">
+    (function () {
+      const previewImg = document.getElementById('preview-photo');
+      const previewStatus = document.getElementById('preview-status');
+      const inputKamera = document.getElementById('input-kamera');
+      const inputGaleri = document.getElementById('input-galeri');
+      const btnContoh = document.getElementById('btn-ganti-contoh');
+
+      const samplePhotos = [
+        { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDMSaU46wu1IRGJVebd7UpudFO0PvlfJCpageWPcnSE4f0WhlIAwAuq11_ETHHtR_TnXhKzbziEerAbRCFS61dhQ4AU6sn9UDcNmY71VUJGyvY9T6nFFI5JX5eHPfq_8bzsXD1pXxCO1wmnuMuLqZefOB1wSc0Y5RdsjDsCMHbuO5izrmccq5A9Y8fFjgkD9QB9mzfSMf8u9AjXh8fNg1XRSIeIHUwFG61ZUHYuzgtu9GzmNRzMFUK1O437A-g', text: 'Contoh foto siap diperiksa (cahaya cukup & fokus jelas)' },
+        { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAYOrPkJlSDZmHrmX1AiwIET46sSjybYvX5R401vkyLRwsoGu9SekD5a49OZdaF-xK0zp8WQNsD009tr77YYk1Fie2_5u410K2FeSWVQ0G2jLCBYsqnjXlIhIduF7W4inpJMhC9EU1v9nUiTqon3RTRig-g37boePXvobP143xZr32jxmi7DlEBPfJmUjNCk6mNzKZMq_jLXjOw3xKkg2D5F8aPxJPwerAeLB99yvpyYo9o6iJfwpHDHw', text: 'Contoh foto daun dengan bercak belah ketupat' },
+        { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDTeRZt6nCFdt0UMXIH5Wa1cR2Rf3qDluyZJYJS3K_zCjbmxIumM4H9C9uWslHanlQikVz8nDkBJ5I-zrNnu7XRh18qzw30ocdhA2adTc_6na6l5KCEjXBBksN6bBG4aUBS0_ALSaSVa4QHOhfN-nAO6XYhtt0oaqTDhHH2NjN6BraiaT10mk9B7_SMFfdOrhg-A9bKVJ5s0p-CQx8ZGdyx4bk9COG53m_XtJawHsKxcilGSbo_40zt6IgZ0fEzWw', text: 'Contoh foto pangkal batang dengan wereng cokelat' }
+      ];
+      let sampleIdx = 0;
+
+      function handleFile(file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          previewImg.src = e.target.result;
+          previewStatus.textContent = 'Foto dipilih: ' + file.name;
+        };
+        reader.readAsDataURL(file);
+      }
+
+      inputKamera.addEventListener('change', function (e) { handleFile(e.target.files[0]); });
+      inputGaleri.addEventListener('change', function (e) { handleFile(e.target.files[0]); });
+      btnContoh.addEventListener('click', function () {
+        sampleIdx = (sampleIdx + 1) % samplePhotos.length;
+        previewImg.src = samplePhotos[sampleIdx].src;
+        previewStatus.textContent = samplePhotos[sampleIdx].text;
+      });
+    })();
+  </script>
+
+
+</body></html>

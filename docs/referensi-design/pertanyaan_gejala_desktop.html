@@ -1,0 +1,475 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pertanyaan Gejala — PadiSehat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2F0E6',
+        'on-primary-container': '#123820',
+        'secondary': '#7F5700',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFF1CE',
+        'on-secondary-container': '#432C00',
+        'tertiary': '#623A1B',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F7EAE0',
+        'on-tertiary-container': '#482407',
+        'accent-lime': '#A6D854',
+        'on-accent-lime': '#122318',
+        'accent-gold': '#F2C138',
+        'on-accent-gold': '#1F1600',
+        'water-blue': '#026AA2',
+        'on-water-blue': '#FFFFFF',
+        'water-container': '#E0F2FE',
+        'on-water-container': '#074267',
+        'success': '#1B5E34',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A5B04',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'surface': '#F6F8F4',
+        'on-surface': '#121E16',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF3EC',
+        'surface-container': '#E5ECE2',
+        'surface-container-high': '#DAE4D6',
+        'on-surface-variant': '#3C4A41',
+        'outline': '#5D6B61',
+        'outline-variant': '#CFD9CD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 300; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header Navigasi Utama -->
+  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+    <div class="max-w-[1240px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-10 h-10 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">eco</span>
+        </span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">PadiSehat</span>
+      </a>
+
+      <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Beranda</span>
+        </a>
+        <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">
+          <span data-design-text-token="label-lg">Periksa Padi</span>
+        </a>
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Panduan</span>
+        </a>
+        <a href="../beranda-desktop/BerandaDesktop.html#jadwal-sawah" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Catatan Sawah</span>
+        </a>
+      </nav>
+
+      <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary hover:opacity-90 transition-colors duration-state-change shrink-0">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Periksa Padi Saya</span>
+        <span class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime inline-flex items-center justify-center" aria-hidden="true">
+          <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1040px] w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
+    <!-- Bar Kemajuan Pertanyaan (Satu Pertanyaan per Layar) -->
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" class="inline-flex items-center gap-gutter-sm min-h-[48px] px-gutter-md rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface hover:border-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Ganti Foto</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" data-step-btn="1" class="step-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant">1. Umur</button>
+        <button type="button" data-step-btn="2" class="step-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant">2. Bagian</button>
+        <button type="button" data-step-btn="3" class="step-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-primary text-on-primary">3. Gejala</button>
+        <button type="button" data-step-btn="4" class="step-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant">4. Air</button>
+        <button type="button" data-step-btn="5" class="step-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant">5. Pupuk</button>
+      </div>
+    </div>
+
+    <!-- Kontainer Pertanyaan Tunggal -->
+    <section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Pertanyaan 1: Umur / Fase Padi -->
+      <div id="step-1" class="step-panel flex flex-col gap-gutter-lg" hidden>
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary">PERTANYAAN 1 DARI 5</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">
+            Sekarang padi Anda di fase umur berapa?
+          </h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant mt-1">Pilih satu fase yang paling sesuai dengan kondisi di sawah.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Persemaian (0 sampai 20 hari)</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Vegetatif Awal (1 sampai 20 HST)</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border-2 border-primary bg-primary-container text-left flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">Anakan Aktif (21 sampai 40 HST)</span>
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">check_circle</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Bunting (41 sampai 55 HST)</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Berbunga (56 sampai 70 HST)</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pengisian Bulir (71 sampai 95 HST)</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary col-span-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Menjelang Panen (&gt; 95 HST)</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Pertanyaan 2: Bagian yang Terserang -->
+      <div id="step-2" class="step-panel flex flex-col gap-gutter-lg" hidden>
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary">PERTANYAAN 2 DARI 5</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">
+            Bagian padi mana yang paling banyak bermasalah?
+          </h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant mt-1">Pilih satu bagian tanaman yang paling jelas terlihat.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button type="button" class="choice-btn min-h-[72px] p-gutter-lg rounded-lg border-2 border-primary bg-primary-container text-left flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">eco</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">Daun padi</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[72px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center gap-gutter-md hover:border-primary">
+            <span class="material-symbols-outlined text-[28px] text-tertiary" aria-hidden="true">grass</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Batang &amp; pangkal dekat air</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[72px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center gap-gutter-md hover:border-primary">
+            <span class="material-symbols-outlined text-[28px] text-secondary" aria-hidden="true">grain</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Malai atau bulir padi</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[72px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center gap-gutter-md hover:border-primary">
+            <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">forest</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Seluruh rumpun tampak sakit</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Pertanyaan 3 (Aktif Default): Gejala yang Terlihat dengan Foto Contoh -->
+      <div id="step-3" class="step-panel flex flex-col gap-gutter-lg">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary">PERTANYAAN 3 DARI 5</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">
+            Gejala mana yang paling mirip dengan padi Anda?
+          </h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant mt-1">Sentuh satu atau lebih foto contoh yang paling cocok dengan keadaan di sawah.</p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-md">
+          <!-- Pilihan Gejala 1 (Terpilih) -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="symptom-card rounded-lg border-2 border-primary bg-primary-container overflow-hidden text-left flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYOrPkJlSDZmHrmX1AiwIET46sSjybYvX5R401vkyLRwsoGu9SekD5a49OZdaF-xK0zp8WQNsD009tr77YYk1Fie2_5u410K2FeSWVQ0G2jLCBYsqnjXlIhIduF7W4inpJMhC9EU1v9nUiTqon3RTRig-g37boePXvobP143xZr32jxmi7DlEBPfJmUjNCk6mNzKZMq_jLXjOw3xKkg2D5F8aPxJPwerAeLB99yvpyYo9o6iJfwpHDHw" alt="Bercak cokelat berbentuk belah ketupat pada daun" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex items-start justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">Bercak cokelat belah ketupat</span>
+              <span class="material-symbols-outlined text-[24px] text-primary shrink-0" aria-hidden="true">check_circle</span>
+            </div>
+          </button>
+
+          <!-- Pilihan Gejala 2 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="symptom-card rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden text-left flex flex-col hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQNxkjJZKYVRYATW1dXxZAXdbr2HhfC1VzOEFPSRSN_n0h9gxiBIA8bF9IoKhiL9rHqSnUhfhtBhVeiOTyTOc1y6iajoK8yZdQiSG0s320Kn0Tu3uFej5M33JtfnHqDsgZZvs8RVKrkWPSqwk2mqTjY59zCcRJqfSVaMj5v1ojIvSJPKlk7CbfVoIUw-JWPe8SQtzpX6MURCwVdiFa0unNHd-qkNhyXHE3zeY6aogGniddGuwp2_SAjv3LrQ" alt="Tepi daun kering menguning" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex items-start justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tepi daun kering &amp; menggulung</span>
+              <span class="material-symbols-outlined text-[24px] text-outline shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+          </button>
+
+          <!-- Pilihan Gejala 3 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="symptom-card rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden text-left flex flex-col hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_JmGIHFhKQIh-APXxMVt_CTfDvHLj9DndS3FwJjpM-tskd01aOX7LnEdRDxVOq93JPiAsHR4bGUhQjkCu06V9I51qlgL4hDz9av2YuBCaXB9LVs-4ErnklQrMrdEhoXABMHnQ8KcnJeEv-YAlWnHQzud_lYYBB29_Ous66dOuy8Wmf9Uvv3KCAGnaPS9dMMe2ohTpXF3-pZ8K4RhEwHMdUEM5S6RWDc-J1b9f70_q816O7mbG4RteDmB3V2as652_pcGo" alt="Daun padi menguning" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex items-start justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Daun menguning merata</span>
+              <span class="material-symbols-outlined text-[24px] text-outline shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+          </button>
+
+          <!-- Pilihan Gejala 4 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="symptom-card rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden text-left flex flex-col hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTeRZt6nCFdt0UMXIH5Wa1cR2Rf3qDluyZJYJS3K_zCjbmxIumM4H9C9uWslHanlQikVz8nDkBJ5I-zrNnu7XRh18qzw30ocdhA2adTc_6na6l5KCEjXBBksN6bBG4aUBS0_ALSaSVa4QHOhfN-nAO6XYhtt0oaqTDhHH2NjN6BraiaT10mk9B7_SMFfdOrhg-A9bKVJ5s0p-CQx8ZGdyx4bk9COG53m_XtJawHsKxcilGSbo_40zt6IgZ0fEzWw" alt="Ada wereng di pangkal batang" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex items-start justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Ada wereng di pangkal batang</span>
+              <span class="material-symbols-outlined text-[24px] text-outline shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+          </button>
+
+          <!-- Pilihan Gejala 5 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="symptom-card rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden text-left flex flex-col hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhclJjYZ30W9f1rTR8tW2KY4UpQDuI7TJgjZfHxmGBIumH52-7ivVzxeoPYDMQhVMDzUUB7JVIVTKKPCYVdghHsH6yC5UQPRs7faJ95T3uqMRAYh-SpLFGm0FbnFQt3Ooox1sgxK5FtJspeVKKrt39OGzxtHQyZ4hyMrv_jdDM4LMhVg93oOnkP4wvzz8MTzHF4vf6Wripok_fplQDAbv1COEnCwpTdzrTFKSACZPeJJS4qX5Hqy0HLpspBBPn-A" alt="Malai kosong putih atau ada ulat di batang" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex items-start justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Malai kosong / ulat di batang</span>
+              <span class="material-symbols-outlined text-[24px] text-outline shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+          </button>
+
+          <!-- Pilihan Gejala 6 -->
+          <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="symptom-card rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden text-left flex flex-col hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2-xsBJCCxSPZ-Ul4OYOFJ0vSG-hJOkIDZXA5wB2dJreDNdRx2nsdK3_gxbmFyTyvMQFJtTAP1lywHQeWzM4Prt5t0glNzWW56TxhZVZC6zksqQPh9KISMQSU274i0-A1w5E1CKL_saE0xxmV4G_jppxz0rDOm20uMssXSYImDvD_V3sYazu2BJI26tqRR8ygAYmSL9_vP1MvVrEwRsE20m6e7HgKcuhFc39PDgw8d08c0jvNUnwOl" alt="Keong mas di sawah dan tanaman kerdil" class="w-full h-36 object-cover">
+            <div class="p-gutter-md flex items-start justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Keong mas / tanaman kerdil</span>
+              <span class="material-symbols-outlined text-[24px] text-outline shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Pertanyaan 4: Kondisi Air -->
+      <div id="step-4" class="step-panel flex flex-col gap-gutter-lg" hidden>
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary">PERTANYAAN 4 DARI 5</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">
+            Bagaimana kondisi air di petak sawah saat ini?
+          </h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant mt-1">Genangan air memengaruhi penyebaran jamur, bakteri, dan keong mas.</p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-md">
+          <button type="button" class="choice-btn min-h-[72px] p-gutter-lg rounded-lg border-2 border-primary bg-primary-container text-left flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-[28px] text-water-blue" aria-hidden="true">water_drop</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">Macak-macak / lembap</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[72px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center gap-gutter-md hover:border-primary">
+            <span class="material-symbols-outlined text-[28px] text-water-blue" aria-hidden="true">waves</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tergenang dalam</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[72px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center gap-gutter-md hover:border-primary">
+            <span class="material-symbols-outlined text-[28px] text-tertiary" aria-hidden="true">wb_sunny</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Kering / retak</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Pertanyaan 5: Pupuk Terakhir -->
+      <div id="step-5" class="step-panel flex flex-col gap-gutter-lg" hidden>
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary">PERTANYAAN 5 DARI 5</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-1">
+            Kapan terakhir kali sawah dipupuk?
+          </h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant mt-1">Pemupukan nitrogen (Urea) berlebih sering memicu serangan blas dan wereng.</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border-2 border-primary bg-primary-container text-left flex items-center justify-between">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">Baru saja (kurang dari 10 hari lalu)</span>
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">check_circle</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sudah 2 sampai 3 minggu lalu</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Lebih dari sebulan / belum dipupuk</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+          <button type="button" class="choice-btn min-h-[64px] p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-lowest text-left flex items-center justify-between hover:border-primary">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tidak ingat</span>
+            <span class="material-symbols-outlined text-[24px] text-outline" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tombol Navigasi Bawah -->
+      <div class="pt-gutter-lg border-t border-outline-variant flex items-center justify-between gap-gutter-md">
+        <button type="button" id="btn-prev" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg rounded-full bg-surface-container-lowest border border-outline text-on-surface hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Sebelumnya</span>
+        </button>
+
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" id="btn-next" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg rounded-full bg-accent-lime text-on-accent-lime hover:opacity-90">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pertanyaan Berikutnya</span>
+            <span class="w-8 h-8 rounded-full bg-primary text-on-primary inline-flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+            </span>
+          </button>
+
+          <a href="../hasil-diagnosis-desktop/HasilDiagnosisDesktop.html" id="btn-finish" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg rounded-full bg-primary text-on-primary hover:opacity-90">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Hasil Pemeriksaan</span>
+            <span class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime inline-flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Konsisten -->
+  <footer class="bg-primary text-on-primary mt-auto">
+    <div class="max-w-[1240px] mx-auto px-gutter-lg py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[24px] text-accent-lime" aria-hidden="true">eco</span>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg">PadiSehat</span>
+        </div>
+        <p data-design-text-token="body-md" class="text-body-md text-on-primary/85">
+          Sumber acuan: Kementerian Pertanian Republik Indonesia &amp; International Rice Research Institute (IRRI).
+        </p>
+      </div>
+      <p data-design-text-token="label-md" class="font-label text-label-md text-on-primary/90">
+        Untuk tanda bahaya berat, segera hubungi Penyuluh Pertanian Lapangan (PPL) setempat.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let currentStep = 3;
+      const totalSteps = 5;
+      const panels = document.querySelectorAll('.step-panel');
+      const pills = document.querySelectorAll('[data-step-btn]');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+
+      function showStep(n) {
+        currentStep = Math.max(1, Math.min(totalSteps, n));
+        panels.forEach((p, idx) => {
+          p.hidden = (idx + 1 !== currentStep);
+        });
+        pills.forEach((pill, idx) => {
+          if (idx + 1 === currentStep) {
+            pill.className = 'step-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-primary text-on-primary';
+          } else {
+            pill.className = 'step-pill px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface-variant';
+          }
+        });
+        btnPrev.disabled = currentStep === 1;
+        btnNext.hidden = currentStep === totalSteps;
+      }
+
+      pills.forEach(pill => {
+        pill.addEventListener('click', () => showStep(Number(pill.dataset.stepBtn)));
+      });
+      btnPrev.addEventListener('click', () => showStep(currentStep - 1));
+      btnNext.addEventListener('click', () => showStep(currentStep + 1));
+
+      document.querySelectorAll('.symptom-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const isSelected = card.classList.contains('border-primary');
+          const icon = card.querySelector('.material-symbols-outlined');
+          const title = card.querySelector('[data-design-text-token="title-md"]');
+          if (isSelected) {
+            card.classList.remove('border-2', 'border-primary', 'bg-primary-container');
+            card.classList.add('border', 'border-outline-variant', 'bg-surface-container-lowest');
+            icon.textContent = 'radio_button_unchecked';
+            icon.classList.remove('text-primary');
+            icon.classList.add('text-outline');
+            title.classList.remove('text-on-primary-container');
+            title.classList.add('text-on-surface');
+          } else {
+            card.classList.remove('border', 'border-outline-variant', 'bg-surface-container-lowest');
+            card.classList.add('border-2', 'border-primary', 'bg-primary-container');
+            icon.textContent = 'check_circle';
+            icon.classList.remove('text-outline');
+            icon.classList.add('text-primary');
+            title.classList.remove('text-on-surface');
+            title.classList.add('text-on-primary-container');
+          }
+        });
+      });
+
+      showStep(3);
+    })();
+  </script>
+
+
+</body></html>

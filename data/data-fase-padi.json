@@ -1,0 +1,84 @@
+[
+  {
+    "id": "persemaian",
+    "nama": "Persemaian",
+    "umur_hst": "sebelum tanam pindah",
+    "ciri": "Bibit di persemaian",
+    "risiko_utama": [
+      "blas-daun",
+      "hawar-daun-bakteri",
+      "keong-mas",
+      "penggerek-batang"
+    ]
+  },
+  {
+    "id": "tanam-awal",
+    "nama": "Tanam awal",
+    "umur_hst": "1-12 HST",
+    "ciri": "Baru tanam pindah/tabela awal",
+    "risiko_utama": [
+      "keong-mas",
+      "hawar-daun-bakteri",
+      "tikus-sawah"
+    ]
+  },
+  {
+    "id": "vegetatif-1",
+    "nama": "Vegetatif 1 / anakan aktif",
+    "umur_hst": "13-36 HST",
+    "ciri": "Pembentukan anakan",
+    "risiko_utama": [
+      "blas-daun",
+      "tungro",
+      "wereng-cokelat",
+      "penggerek-batang",
+      "kekurangan-nitrogen"
+    ]
+  },
+  {
+    "id": "vegetatif-2",
+    "nama": "Vegetatif 2 / anakan maksimum",
+    "umur_hst": "37-60 HST",
+    "ciri": "Anakan maksimum menuju primordia",
+    "risiko_utama": [
+      "hawar-daun-bakteri",
+      "hawar-pelepah",
+      "bercak-cokelat",
+      "wereng-cokelat"
+    ]
+  },
+  {
+    "id": "generatif-1",
+    "nama": "Generatif 1 / bunting-berbunga",
+    "umur_hst": "61-84 HST",
+    "ciri": "Primordia, bunting, keluar malai, berbunga",
+    "risiko_utama": [
+      "blas-leher",
+      "hawar-daun-bakteri",
+      "penggerek-batang",
+      "busuk-batang"
+    ]
+  },
+  {
+    "id": "generatif-2",
+    "nama": "Generatif 2 / pengisian-masak",
+    "umur_hst": "85-120 HST",
+    "ciri": "Pengisian bulir sampai masak",
+    "risiko_utama": [
+      "blas-leher",
+      "bercak-cokelat",
+      "busuk-batang",
+      "tikus-sawah",
+      "kelebihan-nitrogen"
+    ]
+  },
+  {
+    "id": "panen",
+    "nama": "Panen",
+    "umur_hst": "setelah masak fisiologis",
+    "ciri": "Gabah siap panen",
+    "risiko_utama": [
+      "tikus-sawah"
+    ]
+  }
+]

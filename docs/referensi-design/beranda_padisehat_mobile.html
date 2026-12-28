@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Mobile — PadiSehat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2F0E6',
+        'on-primary-container': '#123820',
+        'secondary': '#7F5700',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFF1CE',
+        'on-secondary-container': '#432C00',
+        'tertiary': '#623A1B',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#F7EAE0',
+        'on-tertiary-container': '#482407',
+        'accent-lime': '#A6D854',
+        'on-accent-lime': '#122318',
+        'accent-gold': '#F2C138',
+        'on-accent-gold': '#1F1600',
+        'water-blue': '#026AA2',
+        'on-water-blue': '#FFFFFF',
+        'water-container': '#E0F2FE',
+        'on-water-container': '#074267',
+        'success': '#1B5E34',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A5B04',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'surface': '#F6F8F4',
+        'on-surface': '#121E16',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF3EC',
+        'surface-container': '#E5ECE2',
+        'surface-container-high': '#DAE4D6',
+        'on-surface-variant': '#3C4A41',
+        'outline': '#5D6B61',
+        'outline-variant': '#CFD9CD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['18px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 300; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Header Mobile Ringkas -->
+  <header class="bg-surface-container-lowest border-b border-outline-variant sticky top-0 z-30">
+    <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../beranda-mobile/BerandaMobile.html" class="flex items-center gap-gutter-xs">
+        <span class="w-9 h-9 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">eco</span>
+        </span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">PadiSehat</span>
+      </a>
+      <span class="px-gutter-sm py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">
+        32 HST • Anakan Aktif
+      </span>
+    </div>
+  </header>
+
+  <main class="flex-1 px-gutter-md pt-gutter-md pb-24 flex flex-col gap-gutter-lg">
+    <!-- Hero Mobile Kontras Tinggi untuk Sawah -->
+    <section class="relative rounded-xl overflow-hidden bg-primary">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8HVl6gBzZNcDEBdA8xkvGLXUKHfZ-LRsEB5QBk0hR4rrlaitT7sTJ9d-N8NsqQNezNWN02F_JL5axeNF9hAZtYlTy7dwyuWKVkBURN9Cdpe1IUzA7K3MI1xREjySUysN05KwKdRHtfbNLmY5jjTC4ERRBpBl6UJ8fIZSg-LDrSbiWfWvnb8ygxmnCPf9-t1ULaTQLtVgzYbVTH8dEyE43U_yR2_0oERf7PVvJqzTEt26TN1nY__usAVw" alt="Petani Indonesia memeriksa daun padi di sawah" class="w-full h-56 object-cover">
+      <div class="p-gutter-lg bg-primary text-on-primary flex flex-col gap-gutter-md">
+        <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-primary text-balance">
+          Padi sehat, panen lebih tenang
+        </h1>
+        <p data-design-text-token="body-md" class="text-body-md text-on-primary/90">
+          Foto daun padi yang bermasalah untuk cek kemungkinan penyakit, hama, atau hara.
+        </p>
+
+        <!-- Tombol Sentuh Besar >= 56px -->
+        <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-between min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-accent-lime text-on-accent-lime">
+            <span class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Periksa Padi Saya</span>
+            </span>
+            <span class="w-8 h-8 rounded-full bg-primary text-on-primary inline-flex items-center justify-center" aria-hidden="true">
+              <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+            </span>
+          </a>
+
+          <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[56px] px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface">
+            <span class="material-symbols-outlined text-[24px] text-primary" aria-hidden="true">photo_library</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Pilih Foto dari Galeri</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Cepat Petani di Sawah -->
+    <section class="flex flex-col gap-gutter-md">
+      <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">
+        Menu Sawah Hari Ini
+      </h2>
+
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-md min-h-[104px] flex flex-col justify-between gap-gutter-sm">
+          <span class="w-10 h-10 rounded-full bg-primary-container text-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Panduan 13 Kondisi</span>
+        </a>
+
+        <a href="../pertanyaan-gejala-desktop/PertanyaanGejalaDesktop.html" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-md min-h-[104px] flex flex-col justify-between gap-gutter-sm">
+          <span class="w-10 h-10 rounded-full bg-secondary-container text-secondary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">quiz</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cek Gejala Tanpa Foto</span>
+        </a>
+
+        <a href="../beranda-desktop/BerandaDesktop.html#jadwal-sawah" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-md min-h-[104px] flex flex-col justify-between gap-gutter-sm">
+          <span class="w-10 h-10 rounded-full bg-water-container text-water-blue inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Jadwal &amp; Catatan</span>
+        </a>
+
+        <a href="../hasil-diagnosis-desktop/HasilDiagnosisDesktop.html" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-md min-h-[104px] flex flex-col justify-between gap-gutter-sm">
+          <span class="w-10 h-10 rounded-full bg-error-container text-on-error-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">support_agent</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tanda Bahaya PPL</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contoh Gejala Bergambar -->
+    <section class="flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">
+          Kenali Gejala
+        </h2>
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="font-label text-label-md text-primary underline">Semua</a>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-sm flex items-center gap-gutter-md min-h-[88px]">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYOrPkJlSDZmHrmX1AiwIET46sSjybYvX5R401vkyLRwsoGu9SekD5a49OZdaF-xK0zp8WQNsD009tr77YYk1Fie2_5u410K2FeSWVQ0G2jLCBYsqnjXlIhIduF7W4inpJMhC9EU1v9nUiTqon3RTRig-g37boePXvobP143xZr32jxmi7DlEBPfJmUjNCk6mNzKZMq_jLXjOw3xKkg2D5F8aPxJPwerAeLB99yvpyYo9o6iJfwpHDHw" alt="Blas Daun" class="w-20 h-20 rounded-md object-cover shrink-0">
+          <div class="flex-1">
+            <h3 class="font-headline text-title-lg text-on-surface">Blas Daun</h3>
+            <p class="text-body-md text-on-surface-variant">Bercak cokelat belah ketupat</p>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-primary" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-sm flex items-center gap-gutter-md min-h-[88px]">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTeRZt6nCFdt0UMXIH5Wa1cR2Rf3qDluyZJYJS3K_zCjbmxIumM4H9C9uWslHanlQikVz8nDkBJ5I-zrNnu7XRh18qzw30ocdhA2adTc_6na6l5KCEjXBBksN6bBG4aUBS0_ALSaSVa4QHOhfN-nAO6XYhtt0oaqTDhHH2NjN6BraiaT10mk9B7_SMFfdOrhg-A9bKVJ5s0p-CQx8ZGdyx4bk9COG53m_XtJawHsKxcilGSbo_40zt6IgZ0fEzWw" alt="Wereng Cokelat" class="w-20 h-20 rounded-md object-cover shrink-0">
+          <div class="flex-1">
+            <h3 class="font-headline text-title-lg text-on-surface">Wereng Cokelat</h3>
+            <p class="text-body-md text-on-surface-variant">Ada wereng di pangkal batang</p>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-primary" aria-hidden="true">chevron_right</span>
+        </a>
+      </div>
+    </section>
+
+    <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant text-center pb-gutter-sm">
+      Sumber data resmi: Kementerian Pertanian &amp; IRRI
+    </p>
+  </main>
+
+  <!-- Navigasi Bawah Mobile -->
+  <nav aria-label="Navigasi bawah mobile" class="fixed bottom-0 left-0 right-0 bg-surface-container-lowest border-t border-outline-variant z-30">
+    <div class="grid grid-cols-4">
+      <a href="../beranda-mobile/BerandaMobile.html" aria-current="page" class="min-h-[64px] flex flex-col items-center justify-center gap-0.5 text-primary">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm">Beranda</span>
+      </a>
+      <a href="../periksa-foto-desktop/PeriksaFotoDesktop.html" class="min-h-[64px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">photo_camera</span>
+        <span class="font-label text-label-sm">Periksa</span>
+      </a>
+      <a href="../panduan-hama-penyakit-desktop/PanduanHamaPenyakitDesktop.html" class="min-h-[64px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">eco</span>
+        <span class="font-label text-label-sm">Panduan</span>
+      </a>
+      <a href="../beranda-desktop/BerandaDesktop.html#jadwal-sawah" class="min-h-[64px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">edit_note</span>
+        <span class="font-label text-label-sm">Catatan</span>
+      </a>
+    </div>
+  </nav>
+
+
+
+</body></html>

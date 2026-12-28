@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jadwal perawatan padi dari tanggal tanam dan panduan Bagan Warna Daun (BWD).">
+  <title>Jadwal & Catatan Sawah — PadiSehat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Text:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Langsung ke isi</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="PadiSehat beranda">
+        <img src="assets/images/logo-header.png" alt="Logo PadiSehat" class="brand-logo" width="240" height="73">
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="periksa.html">Periksa Padi</a>
+        <a href="panduan.html">Panduan</a>
+        <a href="catatan.html" aria-current="page">Catatan Sawah</a>
+      </nav>
+      <a href="periksa.html" class="header-cta"><span>Periksa Padi Saya</span><span class="cta-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a>
+    </div>
+  </header>
+
+  <main id="konten-utama" class="page-top">
+    <div class="container">
+      <div class="back-row">
+        <a href="index.html" class="back-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg><span>Kembali ke beranda</span></a>
+        <span class="step-badge">Jadwal & BWD</span>
+      </div>
+
+      <span class="eyebrow">Catatan sawah</span>
+      <h1 class="h2" style="margin:8px 0 10px">Jadwal perawatan dan Bagan Warna Daun</h1>
+      <p class="body-lg muted" style="max-width:860px;margin-bottom:28px">Masukkan tanggal tanam untuk melihat jadwal pemupukan dasar. Gunakan panduan BWD untuk membantu membaca kebutuhan nitrogen. Keputusan akhir tetap mengikuti kondisi sawah dan anjuran setempat.</p>
+
+      <div class="tool-grid">
+        <section class="tool-card" aria-labelledby="judul-jadwal">
+          <span class="eyebrow">Jadwal tanam</span>
+          <h2 class="h3" id="judul-jadwal">Hitung jadwal perawatan</h2>
+          <p class="body-md muted">Pilih tanggal tanam/pindah tanam. Jadwal ini hanya panduan awal.</p>
+
+          <div class="field">
+            <label for="tanggal-tanam">Tanggal tanam / pindah tanam</label>
+            <input type="date" id="tanggal-tanam">
+          </div>
+          <div class="field">
+            <label for="target-hasil">Target hasil (opsional, untuk catatan)</label>
+            <select id="target-hasil">
+              <option value="5">5 ton/ha</option>
+              <option value="6">6 ton/ha</option>
+              <option value="7">7 ton/ha</option>
+              <option value="8">8 ton/ha</option>
+            </select>
+          </div>
+
+          <div class="schedule-list" id="schedule-list" aria-live="polite"></div>
+          <p class="body-md muted" style="margin-top:14px;font-size:16px">Jadwal ini membantu mengingat waktu penting. Dosis pupuk harus mengikuti rekomendasi setempat, hasil uji tanah, dan label/sumber resmi.</p>
+        </section>
+
+        <section class="tool-card" aria-labelledby="judul-bwd">
+          <span class="eyebrow">Bagan Warna Daun (BWD)</span>
+          <h2 class="h3" id="judul-bwd">Cek kebutuhan nitrogen</h2>
+          <p class="body-md muted">Pilih skala warna daun yang paling mirip. BWD membantu membaca kecukupan nitrogen, bukan semua masalah padi.</p>
+
+          <div class="warning-banner" style="margin-top:16px">
+            <div class="warning-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+            <div>
+              <p class="title-md">Peringatan warna layar</p>
+              <p class="body-md muted">Warna di layar HP hanya perkiraan awal. Gunakan kartu BWD asli untuk keputusan pemupukan.</p>
+            </div>
+          </div>
+
+          <div class="bwd-scale" id="bwd-scale">
+            <button type="button" class="bwd-chip" data-skala="2" style="background:#CFE6A8;color:#1f3a16">
+              <span class="num">2</span><span class="lbl">Hijau pucat kekuningan</span>
+            </button>
+            <button type="button" class="bwd-chip" data-skala="3" style="background:#9FC46A;color:#16310f">
+              <span class="num">3</span><span class="lbl">Hijau muda</span>
+            </button>
+            <button type="button" class="bwd-chip" data-skala="4" style="background:#5E9A45;color:#ffffff">
+              <span class="num">4</span><span class="lbl">Hijau sehat</span>
+            </button>
+            <button type="button" class="bwd-chip" data-skala="5" style="background:#2F6B39;color:#ffffff">
+              <span class="num">5</span><span class="lbl">Hijau tua</span>
+            </button>
+          </div>
+
+          <div class="bwd-result" id="bwd-result" aria-live="polite">
+            <h3>Pilih skala BWD</h3>
+            <p>Hasil akan muncul di sini. Pastikan pengukuran dilakukan pada daun teratas yang membuka penuh, di tempat teduh.</p>
+          </div>
+
+          <div class="note-box">
+            <p class="body-md muted" style="font-size:16px"><strong>Cara ukur singkat:</strong> pilih acak minimal 10 rumpun sehat, bandingkan bagian tengah daun, ukur tiap 7 sampai 10 hari mulai sekitar 21 sampai 28 HST.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="tool-card" style="margin-top:24px" aria-labelledby="judul-riwayat">
+        <span class="eyebrow">Riwayat pemeriksaan</span>
+        <h2 class="h3" id="judul-riwayat" style="margin:8px 0 10px">Catatan sawah tersimpan</h2>
+        <p class="body-md muted">Catatan disimpan di perangkat ini (localStorage). Anda bisa mengekspor atau menghapusnya kapan saja.</p>
+        <div class="result-actions" style="margin-top:16px">
+          <button type="button" class="btn btn-secondary" id="btn-ekspor-catatan">Ekspor catatan</button>
+          <button type="button" class="btn btn-outline" id="btn-hapus-semua">Hapus semua catatan</button>
+        </div>
+        <p id="catatan-status" class="body-md muted" style="margin-top:10px" aria-live="polite"></p>
+        <div id="daftar-catatan" class="schedule-list" style="margin-top:16px"></div>
+      </section>
+
+      <div class="source-list" style="margin-top:28px;background:var(--surface-lowest);border:1px solid var(--outline-variant);border-radius:16px;padding:20px">
+        <h3>Sumber</h3>
+        <ul id="bwd-sumber"><li>Memuat sumber...</li></ul>
+      </div>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-footer-final.png" alt="Logo PadiSehat" class="footer-brand-logo" width="320" height="97">
+      </div>
+      <p class="footer-source">Sumber acuan: Kementerian Pertanian Republik Indonesia dan International Rice Research Institute (IRRI).</p>
+      <p class="footer-note">Untuk tanda bahaya berat, segera hubungi Penyuluh Pertanian Lapangan (PPL) setempat.</p>
+    </div>
+  </footer>
+  <nav class="mobile-nav" aria-label="Navigasi bawah">
+    <div class="mobile-nav-inner">
+      <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>Beranda</span></a>
+      <a href="periksa.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg><span>Periksa</span></a>
+      <a href="panduan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Panduan</span></a>
+      <a href="catatan.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Catatan</span></a>
+    </div>
+  </nav>
+  <script src="js/catatan-sawah.js"></script>
+  <script src="js/catatan.js"></script>
+  <script src="js/sw-register.js"></script>
+</body>
+</html>

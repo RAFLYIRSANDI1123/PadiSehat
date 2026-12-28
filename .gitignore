@@ -1,0 +1,17 @@
+﻿# Environment variables (jangan commit kunci)
+.env
+.env.local
+.env*.local
+!.env.example
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Node/build
+node_modules/
+.vercel/
+
+# Temporary screenshots/output
+tmp-*.png

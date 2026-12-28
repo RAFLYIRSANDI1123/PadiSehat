@@ -1,0 +1,213 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kirim foto padi untuk diperiksa. Ambil foto dari kamera atau pilih dari galeri.">
+  <title>Periksa Foto Padi — PadiSehat</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Text:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Langsung ke isi</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="PadiSehat beranda">
+        <img src="assets/images/logo-header.png" alt="Logo PadiSehat" class="brand-logo" width="240" height="73">
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="periksa.html" aria-current="page">Periksa Padi</a>
+        <a href="panduan.html">Panduan</a>
+        <a href="catatan.html">Catatan Sawah</a>
+      </nav>
+      <a href="periksa.html" class="header-cta">
+        <span>Periksa Padi Saya</span>
+        <span class="cta-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="konten-utama" class="page-top">
+    <div class="container">
+      <div class="back-row">
+        <a href="index.html" class="back-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          <span>Kembali ke beranda</span>
+        </a>
+        <span class="step-badge" id="langkah-info">Langkah 1 dari 3 • Siapkan foto padi</span>
+      </div>
+
+      <div class="periksa-grid">
+        <section class="panel" aria-labelledby="judul-periksa">
+          <span class="eyebrow">Periksa foto</span>
+          <h1 class="h2 panel-title" id="judul-periksa" style="margin-top:8px">Foto bagian padi yang bermasalah</h1>
+          <p class="body-md muted panel-lead">Ambil foto langsung dari kamera atau pilih foto yang sudah ada di galeri HP Anda. Foto diperkecil di perangkat ini agar hemat kuota.</p>
+
+          <div class="preview-frame">
+            <div id="preview-placeholder" class="preview-placeholder">
+              <div class="ph-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg>
+              </div>
+              <p class="title-md" style="color:var(--on-surface)">Belum ada foto</p>
+              <p class="body-md">Pilih tombol di bawah untuk mengambil foto atau memilih dari galeri.</p>
+            </div>
+            <img id="preview-foto" class="preview-media" alt="Pratinjau foto padi yang dipilih" hidden>
+            <div id="status-wrap" class="status-wrap status-netral">
+              <span class="status-dot" aria-hidden="true"></span>
+              <p id="status-foto" class="status-text">Belum ada foto dipilih.</p>
+            </div>
+          </div>
+          <p id="meta-foto" class="meta-foto" hidden></p>
+          <div id="pesan-error" class="error-box" role="alert" aria-live="polite" hidden></div>
+
+          <div class="action-grid">
+            <button type="button" id="btn-buka-kamera" class="btn btn-primary">
+              <svg class="icon icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>Buka Kamera</span>
+            </button>
+            <button type="button" id="btn-galeri" class="btn btn-secondary">
+              <svg class="icon icon-lg" style="color:var(--primary)" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.86-3.86a2 2 0 0 0-2.83 0L6 21"/></svg>
+              <span>Pilih dari Galeri</span>
+            </button>
+          </div>
+
+          <!-- Kamera langsung di halaman -->
+          <div id="area-kamera" hidden>
+            <div class="preview-frame">
+              <video id="video-kamera" class="preview-media" autoplay playsinline muted style="width:100%;display:block;border-radius:14px;background:#000" aria-label="Pratinjau kamera langsung"></video>
+            </div>
+            <div class="preview-actions" style="margin-top:12px">
+              <button type="button" id="btn-ambil-foto" class="btn btn-primary">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M3 7a2 2 0 0 1 2-2h1l2-3h6l2 3h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>
+                <span>Ambil Foto</span>
+              </button>
+              <button type="button" id="btn-ganti-kamera" class="btn btn-secondary" hidden>
+                <span>Ganti Kamera</span>
+              </button>
+              <button type="button" id="btn-tutup-kamera" class="btn btn-outline">
+                <span>Tutup Kamera</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="action-note">Jika kamera tidak bisa dibuka, izinkan akses kamera di pengaturan browser atau gunakan tombol Pilih dari Galeri.</p>
+
+          <!-- Input file tersembunyi -->
+          <input id="input-kamera" type="file" accept="image/*" capture="environment" class="sr-only-input" aria-label="Ambil foto dengan kamera" tabindex="-1">
+          <input id="input-galeri" type="file" accept="image/*" class="sr-only-input" aria-label="Pilih foto dari galeri" tabindex="-1">
+
+          <label class="consent-row" style="display:flex;gap:12px;align-items:flex-start;margin-top:16px;padding:14px 16px;background:var(--surface-low);border:1px solid var(--outline-variant);border-radius:14px">
+            <input type="checkbox" id="izin-simpan-foto" style="width:22px;height:22px;margin-top:3px;flex-shrink:0">
+            <span class="body-md" style="font-size:17px;line-height:26px;color:var(--on-surface-variant)">Saya izinkan foto ini disimpan secara privat untuk membantu pemeriksaan/perbaikan layanan. Tanpa centang ini, foto tidak disimpan permanen.</span>
+          </label>
+
+          <div class="preview-actions">
+            <button type="button" id="btn-ulang" class="btn btn-secondary" hidden>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              <span>Ganti foto</span>
+            </button>
+            <button type="button" id="btn-gunakan" class="btn btn-primary is-disabled" disabled>
+              <span>Kirim dan Scan Foto</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+            <a href="periksa-manual.html?mode=foto" id="btn-lanjut-pertanyaan" class="btn btn-outline is-disabled" aria-disabled="true" tabindex="-1" hidden>
+              <span>Isi pertanyaan dulu (pilihan)</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <button type="button" id="btn-hapus-foto" class="btn btn-secondary" hidden>
+              <span>Hapus foto</span>
+            </button>
+          </div>
+
+          <hr class="divider">
+          <div class="next-row">
+            <p class="body-md muted" id="teks-lanjut">Setelah foto siap, lanjut jawab pertanyaan singkat agar hasil lebih tepat. Anda juga bisa periksa manual tanpa foto.</p>
+            <a href="periksa-manual.html" class="btn btn-outline">
+              <span>Lanjut tanpa foto</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </section>
+
+        <aside class="panel" aria-labelledby="panduan-foto">
+          <span class="eyebrow">Panduan memotret</span>
+          <h2 class="h3" id="panduan-foto" style="margin-top:8px;margin-bottom:20px">Agar foto mudah diperiksa</h2>
+
+          <ul class="guide-list">
+            <li class="guide-item">
+              <span class="guide-icon green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <div>
+                <h3>1. Dekat ke bagian sakit</h3>
+                <p>Jarak sekitar sejengkal (15 sampai 20 cm) dari bercak, hama, atau bagian yang berubah warna.</p>
+              </div>
+            </li>
+            <li class="guide-item">
+              <span class="guide-icon gold" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+              <div>
+                <h3>2. Cahaya cukup</h3>
+                <p>Foto di tempat terang. Jangan membelakangi matahari agar daun tidak gelap.</p>
+              </div>
+            </li>
+            <li class="guide-item">
+              <span class="guide-icon green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+              <div>
+                <h3>3. Tidak buram</h3>
+                <p>Pegang daun dengan satu tangan bila angin kencang. Pastikan bercak terlihat tajam.</p>
+              </div>
+            </li>
+            <li class="guide-item">
+              <span class="guide-icon green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+              <div>
+                <h3>4. Sertakan bagian sehat</h3>
+                <p>Tampilkan batas antara bagian sakit dan bagian hijau sehat agar mudah dibandingkan.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="warning-banner" style="margin-top:24px">
+            <div class="warning-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            </div>
+            <div>
+              <p class="title-md" style="margin-bottom:4px">Privasi foto</p>
+              <p class="body-md muted">Foto hanya disiapkan di perangkat Anda pada tahap ini. Metadata lokasi dibersihkan saat foto diproses.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-footer-final.png" alt="Logo PadiSehat" class="footer-brand-logo" width="320" height="97">
+      </div>
+      <p class="footer-source">Sumber acuan: Kementerian Pertanian Republik Indonesia dan International Rice Research Institute (IRRI).</p>
+      <p class="footer-note">Untuk tanda bahaya berat, segera hubungi Penyuluh Pertanian Lapangan (PPL) setempat.</p>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Navigasi bawah">
+    <div class="mobile-nav-inner">
+      <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>Beranda</span></a>
+      <a href="periksa.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg><span>Periksa</span></a>
+      <a href="panduan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>Panduan</span></a>
+      <a href="catatan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><span>Catatan</span></a>
+    </div>
+  </nav>
+
+  <style>
+    .sr-only-input{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap;border:0}
+  </style>
+  <script src="js/catatan-sawah.js"></script>
+  <script src="js/periksa.js"></script>
+  <script src="js/sw-register.js"></script>
+</body>
+</html>
