@@ -7,9 +7,10 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../..');
-const BASE = 'http://localhost:8123';
+const BASE = process.env.AUDIT_BASE || 'http://localhost:8123';
 const SHOT = path.join(ROOT, 'docs/screenshot/audit');
 fs.mkdirSync(SHOT, { recursive: true });
+const tag = process.env.AUDIT_TAG || 'lokal';
 
 let failures = 0;
 function ok(name) { console.log('PASS:', name); }
@@ -52,6 +53,8 @@ for (const p of ['index.html', 'periksa.html', 'periksa-manual.html', 'panduan.h
   const data = await resp.json();
   if (resp.ok() && data.ok && data.hasil) ok('API /api/diagnosis mode=' + data.mode);
   else fail('API /api/diagnosis', JSON.stringify(data).slice(0, 200));
+  if (data.mode === 'contoh') fail('diagnosis bukan mode contoh', 'masih mode contoh padahal kunci AI terpasang');
+  else ok('diagnosis tidak jatuh ke mode contoh (mode=' + data.mode + ')');
 }
 
 // ---------- 3. API public-config ----------
@@ -241,6 +244,13 @@ for (const p of ['index.html', 'periksa.html', 'periksa-manual.html', 'panduan.h
   const judul = await page.$eval('.detail-panel h2', el => el.textContent);
   if (/Tungro/i.test(judul)) ok('panduan: hash #tungro membuka detail Tungro');
   else fail('panduan: hash detail', judul);
+
+  // bukti data dari Supabase, bukan fallback JSON lokal
+  await go('panduan.html');
+  await page.waitForFunction(() => document.querySelectorAll('.p-card').length > 0, { timeout: 10000 });
+  const catatanSumber = await page.$eval('#sumber-data-note', el => el.textContent);
+  if (/Supabase/.test(catatanSumber)) ok('panduan: data dari Supabase (' + catatanSumber.trim() + ')');
+  else fail('panduan: sumber data', catatanSumber);
 }
 
 // ---------- 8. Catatan: jadwal, BWD, riwayat, ekspor ----------
@@ -300,6 +310,19 @@ for (const p of ['index.html', 'periksa.html', 'periksa-manual.html', 'panduan.h
     else ok('mobile tanpa overflow: ' + p);
   }
   await m.close();
+}
+
+// ---------- 11. Screenshot beranda desktop + mobile ----------
+{
+  await go('index.html');
+  await page.screenshot({ path: path.join(SHOT, 'beranda-desktop-' + tag + '.png'), fullPage: true });
+  ok('screenshot beranda desktop: ' + tag);
+  const m2 = await ctx.newPage();
+  await m2.setViewportSize({ width: 390, height: 844 });
+  await m2.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
+  await m2.screenshot({ path: path.join(SHOT, 'beranda-mobile-' + tag + '.png'), fullPage: true });
+  ok('screenshot beranda mobile: ' + tag);
+  await m2.close();
 }
 
 // ---------- Ringkasan error konsol/jaringan ----------

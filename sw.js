@@ -1,4 +1,4 @@
-const CACHE = 'padisehat-v12';
+const CACHE = 'padisehat-v13';
 const ASSETS = [
   '/', '/index.html', '/periksa.html', '/periksa-manual.html', '/panduan.html', '/catatan.html',
   '/css/styles.css',

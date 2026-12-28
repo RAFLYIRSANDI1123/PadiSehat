@@ -24,16 +24,16 @@ window.PadiSehatData = (() => {
   function mapConditions(rows) {
     // Coba petakan skema Supabase ke skema lokal yang dipakai aplikasi.
     return rows.map(r => {
-      // Jika sudah mirip skema lokal, pakai langsung.
-      if (r.gejala_khas || r.id && r.nama && r.kategori) {
+      // Petakan jika ada cukup informasi kondisi (skema lokal atau Supabase).
+      if (r.gejala_khas || (r.id && (r.nama || r.name || r.category))) {
         return {
           id: r.id || r.slug || r.kode,
           nama: r.nama || r.name,
           kategori: r.kategori || r.category || '',
           penyebab: r.penyebab || r.cause || '',
           fase: r.fase || r.fase_rawan || r.phases || [],
-          gejala_khas: r.gejala_khas || r.symptoms_typical || [],
-          gejala_pembeda: r.gejala_pembeda || r.symptoms_diff || [],
+          gejala_khas: r.gejala_khas || r.characteristic_symptoms || r.symptoms_typical || [],
+          gejala_pembeda: r.gejala_pembeda || r.distinguishing_symptoms || r.symptoms_diff || [],
           kondisi_pendukung: r.kondisi_pendukung || r.supporting_conditions || [],
           pengendalian_budaya: r.pengendalian_budaya || r.cultural_control || [],
           pengendalian_hayati: r.pengendalian_hayati || r.biological_control || [],
@@ -41,8 +41,8 @@ window.PadiSehatData = (() => {
           pencegahan: r.pencegahan || r.prevention || [],
           tanda_bahaya: r.tanda_bahaya || r.danger_signs || [],
           sumber: r.sumber || r.sources || [],
-          foto_contoh: r.foto_contoh || r.image_url || null,
-          catatan_foto: r.catatan_foto || r.image_note || ''
+          foto_contoh: r.foto_contoh || r.example_photo || r.image_url || null,
+          catatan_foto: r.catatan_foto || r.photo_note || r.image_note || ''
         };
       }
       return r;
@@ -51,12 +51,12 @@ window.PadiSehatData = (() => {
 
   function mapSymptoms(rows) {
     return rows.map(r => {
-      if (r.kandidat_kondisi || r.pertanyaan_lanjutan) return r;
+      if (r.kandidat_kondisi || r.candidate_condition_ids || r.pertanyaan_lanjutan || r.follow_up_questions) return r;
       return {
         id: r.id || r.slug || r.kode,
         label: r.label || r.nama || r.name,
         kandidat_kondisi: r.kandidat_kondisi || r.candidate_condition_ids || r.condition_ids || [],
-        pertanyaan_lanjutan: r.pertanyaan_lanjutan || r.follow_up || ''
+        pertanyaan_lanjutan: r.pertanyaan_lanjutan || r.follow_up_questions || r.follow_up || ''
       };
     }).filter(r => r && r.id && r.label);
   }
